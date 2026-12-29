@@ -1,0 +1,56 @@
+/* AceGuide Design Tokens — 影石 Ace Pro 暗黑工业风 & 户外高对比度 */
+:root {
+  /* 背景色阶 */
+  --bg-page: #07090c;
+  --bg-app: #0b0d10;
+  --bg-surface: #14181f;
+  --bg-surface-2: #1c222c;
+  --bg-surface-3: #252d3a;
+  --bg-elevated: rgba(20, 24, 31, 0.92);
+
+  /* 文字色阶（保证户外强光高可读性） */
+  --text-primary: #f5f7fa;
+  --text-secondary: #a8b3c4;
+  --text-muted: #707c8f;
+  --text-inverse: #0b0d10;
+
+  /* 品牌强调色：影石亮黄 + 徕卡红 + 功能色 */
+  --accent: #ffd000;
+  --accent-hover: #ffe047;
+  --accent-soft: rgba(255, 208, 0, 0.14);
+  --accent-border: rgba(255, 208, 0, 0.42);
+
+  --danger: #ff4d4f;
+  --danger-soft: rgba(255, 77, 79, 0.14);
+  --danger-border: rgba(255, 77, 79, 0.36);
+
+  --success: #2dd488;
+  --success-soft: rgba(45, 212, 136, 0.14);
+  --info: #4dabff;
+  --info-soft: rgba(77, 171, 255, 0.15);
+  --purple: #b388ff;
+  --purple-soft: rgba(179, 136, 255, 0.15);
+
+  /* 边框与阴影 */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.13);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.38);
+  --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.55);
+
+  /* 圆角与间距 */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* 字阶 */
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Consolas, monospace;
+
+  /* 布局尺寸 */
+  --header-height: 58px;
+  --tabbar-height: 66px;
+  --max-app-width: 480px;
+}

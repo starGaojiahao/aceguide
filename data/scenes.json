@@ -1,0 +1,5211 @@
+[
+  {
+    "id": "sunny-mountain-lake-video",
+    "title": "晴天山川湖海大风光",
+    "subtitle": "天空云层不过曝，湖水山林细节拉满",
+    "mediaType": "video",
+    "category": "自然山海",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "晴天风景",
+      "山川",
+      "湖泊",
+      "大海",
+      "大太阳",
+      "天空发白",
+      "风光视频",
+      "自然风光",
+      "爬山风景"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动（晴天自动低 ISO）",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或清新/徕卡自然）",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "开启九宫格网格线"
+    },
+    "paramReasons": [
+      "一代 Ace Pro 选 4K 30fps 会自动激活 Active HDR，大晴天蓝天白云和背阴山体都能看清",
+      "EV 减 0.3 可守住云层和水面高光细节，画面更有质感不发灰",
+      "自然广角既保留开阔感，又能矫正边缘山峰和海平面的弯曲畸变"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖选【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，锐度【中】，色彩【标准】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "切换为【自然广角】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "开启【网格线】，音频选【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "一代 Ace Pro 如果切到 4K 60fps 将不会开启 Active HDR，大晴天强光差容易把云层拍成死白",
+      "切忌像扫雷一样左右来回快速甩镜头，每个空镜只朝一个方向慢移"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "三分法地平线 + 岸边前景层次",
+      "tips": [
+        "海平面或远山线压在下三分线（拍天空云海）或上三分线（拍清澈湖面），不要正切屏幕正中间",
+        "镜头前 1~2 米带入一块礁石、栈道或树枝当前景，立刻告别“游客打卡照”的扁平感"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "胸前或眼平高度双手稳持，风大时夹紧双肘贴身防抖",
+      "movementSteps": [
+        "站在观景台或岸边找好前景与远山，先静止不动录 2 秒",
+        "身体当轴心，缓慢匀速向右平移或缓缓向前推进 6~8 秒",
+        "终点再定格停稳 2 秒结束录制，后期剪辑衔接极顺滑"
+      ],
+      "gear": [
+        "迷你手柄/短自拍杆",
+        "擦镜布（防强光眩光）"
+      ],
+      "postTip": "直出色彩已经很通透，如需电影感可在影石 App 微调饱和度 +10、高光 -15。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/sunny-mountain-lake-video.jpg",
+      "alt": "晴天山川湖泊风光参考构图",
+      "searchQuery": "mountain lake sunny landscape scenery",
+      "fallbackQuery": "mountain lake nature"
+    }
+  },
+  {
+    "id": "sunny-landscape-photo",
+    "title": "晴天壮丽风光大片",
+    "subtitle": "4800万超高像素直出壁纸级风景照",
+    "mediaType": "photo",
+    "category": "自然山海",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "风景照",
+      "拍风景",
+      "风光照片",
+      "拍照",
+      "壁纸",
+      "山景照片",
+      "海景照片",
+      "晴天拍照"
+    ],
+    "quickParams": {
+      "mode": "HDR 拍照",
+      "resolution": "48MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "自然广角",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "鲜艳",
+      "filter": "无（或徕卡鲜艳）",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍远山可用 2x（仅 12MP）",
+      "extraSwitch": "开启九宫格网格线，JPG 格式直出"
+    },
+    "paramReasons": [
+      "晴天光线极足时选 48MP 可发挥传感器全部解析力，后期放大裁切发朋友圈依然锐利",
+      "HDR 拍照会自动合成明暗多张照片，救回亮天空和暗山谷",
+      "4:3 画幅视野最大，比 16:9 多保留上下 25% 画面方便后期二次构图"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【HDR 拍照】（若前景有快速移动人群改用【普通拍照】）"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 48MP（4:3）"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 设 -0.3，色彩选【鲜艳】或【标准】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【自然广角】或【去畸变】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "打开【网格线】对齐地平线"
+      }
+    ],
+    "pitfalls": [
+      "使用 HDR 拍照按下快门后需稳住相机 1 秒再放下，否则多帧合成容易出现重影",
+      "大风吹动树叶或海浪急涌时，改用【普通拍照】防止动态物体鬼影"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "天地三分法 + 视觉焦点落交叉点",
+      "tips": [
+        "将最显眼的山峰、灯塔、孤树或帆船放在九宫格的任意一个交叉点上",
+        "地平线务必紧贴网格横线保持绝对水平，微歪 2° 都会让风光照片失色"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "双手稳握相机，按下快门瞬间屏息 1 秒防手抖",
+      "movementSteps": [
+        "先环顾四周找一处干净前景（栏杆外、草丛上、水面边）避开杂乱电线",
+        "对齐网格线水平，半秒停稳后轻按顶部快门键",
+        "左侧右滑进相册放大检查云层是否过曝，偏亮就再降一档 EV 补拍"
+      ],
+      "gear": [
+        "擦镜布",
+        "迷你三脚架（可选）"
+      ],
+      "postTip": "4:3 原片可直接在手机相册裁成 16:9 电影感横图或 3:4 小红书竖图。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/sunny-landscape-photo.jpg",
+      "alt": "晴天壮丽山海风光照片参考",
+      "searchQuery": "scenic mountain valley blue sky landscape",
+      "fallbackQuery": "landscape mountain sky"
+    }
+  },
+  {
+    "id": "sunrise-sunset-video",
+    "title": "日出日落黄金时刻",
+    "subtitle": "守住橘红晚霞金光，不拍成惨白一片",
+    "mediaType": "video",
+    "category": "自然山海",
+    "lighting": "日出日落",
+    "difficulty": "入门",
+    "aliases": [
+      "日落",
+      "日出",
+      "夕阳",
+      "晚霞",
+      "黄昏",
+      "落日",
+      "橘子海",
+      "黄金时刻",
+      "太阳落山"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.7",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "手动 5600K~6000K（锁住暖金色）",
+      "colorProfile": "标准",
+      "filter": "无（或复古/暖调滤镜）",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍特写红日可双击 2x 变焦",
+      "extraSwitch": "开机前务必擦干净镜头"
+    },
+    "paramReasons": [
+      "手动把白平衡锁到 5600K~6000K 是拍橘子海和金光晚霞的灵魂，防止自动白平衡把晚霞纠正成灰白色",
+      "EV 压低到 -0.7 让太阳周围霞光呈现浓郁橘红层次，同时让岸边人物和礁石变成高级剪影",
+      "4K 30fps 触发 Active HDR，大幅缓解正对太阳时的明暗死黑与死白"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.7，白平衡手动拉到 5800K，锐度【低】"
+      },
+      {
+        "gesture": "double_tap",
+        "label": "可选双击屏幕",
+        "action": "想把夕阳拍大时双击开启【2x 清晰变焦】"
+      }
+    ],
+    "pitfalls": [
+      "镜头只要有一点指纹或油污，正对夕阳就会出现大片发白雾蒙蒙眩光，拍前必擦镜头",
+      "拍完日落去拍别的场景时，记得把手动白平衡 5800K 调回【自动】，否则后面室内画面会发黄"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "下三分海面反光 + 夕阳落交叉点",
+      "tips": [
+        "将落日放在左/右上方三分交叉点，让海面金色波光斜向延伸到画面底角",
+        "如果太阳太小，直接双击屏幕开启 2x 清晰变焦，落日视觉体积瞬间翻倍"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "蹲低或将翻转屏微仰，贴近海面/沙滩拍出水面金色光带",
+      "movementSteps": [
+        "镜头对准夕阳与海面波光，稳住不动录 4 秒氛围空镜",
+        "可以缓慢从前景礁石或芒草后方平移露出夕阳（遮挡转场感）",
+        "若有人走过画面形成黑色剪影，继续保持机位不动让人物自然走出画面"
+      ],
+      "gear": [
+        "擦镜布（必备）",
+        "迷你三脚架"
+      ],
+      "postTip": "落日前后 15 分钟光线变化极快，可以顺手补录一条 10 秒的定机位空镜做片尾。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/sunrise-sunset-video.jpg",
+      "alt": "海边日落黄金时刻晚霞参考构图",
+      "searchQuery": "golden sunset ocean horizon reflection",
+      "fallbackQuery": "sunset beach orange sky"
+    }
+  },
+  {
+    "id": "blue-hour-silhouette-photo",
+    "title": "海边蓝调时刻剪影",
+    "subtitle": "日落后 20 分钟深蓝紫天空，高级氛围剪影照",
+    "mediaType": "photo",
+    "category": "自然山海",
+    "lighting": "日出日落",
+    "difficulty": "进阶",
+    "aliases": [
+      "蓝调时刻",
+      "剪影",
+      "日落后",
+      "海边剪影",
+      "傍晚拍照",
+      "深蓝天空",
+      "倒影剪影"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "12MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "广角 (Wide)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-1.0",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "手动 4200K（强化梦幻深蓝紫）",
+      "colorProfile": "标准",
+      "filter": "无（或暗调/胶片滤镜）",
+      "sharpness": "低",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "关闭人脸优先测光（防止相机强行把剪影提亮）"
+    },
+    "paramReasons": [
+      "日落后光线已暗，选 12MP 启用像素四合一，进光更纯净噪点远低于 48MP",
+      "EV 压到 -1.0 且关闭人脸优先测光，人物和树木才会变成轮廓干脆的纯黑剪影",
+      "白平衡微冷至 4200K 可放大天际粉紫与深海蓝的电影感冷暖对比"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 12MP（4:3）"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -1.0，白平衡 4200K，确认关闭【人脸优先测光】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选择【广角】收纳大片蓝调天空"
+      }
+    ],
+    "pitfalls": [
+      "拍剪影必须让人物摆出清晰侧脸或张开手臂/牵手动作，正面抱臂站直会拍成一团黑柱子",
+      "蓝调时刻只有日落后 15~25 分钟，动作要快，天全黑后天空失去蓝色层次"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "低机位仰拍 + 湿沙滩天空镜像",
+      "tips": [
+        "蹲到接近沙滩水面位置仰拍，让人物整个上半身完全置身于明亮天空背景内，轮廓不与深色海面重叠",
+        "退潮后的湿沙滩像镜子一样能映出晚霞与剪影倒影，尽量贴地拍"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "机身放低至距地面 20~30cm，把翻转屏翻起 90° 朝上低头看屏构图",
+      "movementSteps": [
+        "请同行小伙伴站在水线边缘，摆出侧身看海、举手或牵手姿势",
+        "贴近湿沙滩向上微仰，把地平线压在画面下 1/3 处",
+        "稳住双手连拍 3 张，挑选动作最舒展、轮廓最干净的一张"
+      ],
+      "gear": [
+        "迷你三脚架",
+        "毛巾（防止机身沾沙）"
+      ],
+      "postTip": "拍照后在手机略微拉高对比度和黑色色阶，剪影边缘立刻如海报般锋利。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/blue-hour-silhouette-photo.jpg",
+      "alt": "海边蓝调时刻人物剪影参考构图",
+      "searchQuery": "twilight blue hour ocean silhouette beach",
+      "fallbackQuery": "blue hour sunset silhouette"
+    }
+  },
+  {
+    "id": "forest-stream-video",
+    "title": "森林溪流与林荫光影",
+    "subtitle": "树影明暗反差大也能拍出绿野仙踪通透感",
+    "mediaType": "video",
+    "category": "自然山海",
+    "lighting": "柔和阴天",
+    "difficulty": "入门",
+    "aliases": [
+      "森林",
+      "树林",
+      "溪流",
+      "山林",
+      "竹林",
+      "公园",
+      "绿野",
+      "林荫道",
+      "小溪"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或清新/胶片滤镜）",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍露珠或枝叶细节可双击 2x",
+      "extraSwitch": "音频切【立体声】收录流水鸟鸣 ASMR"
+    },
+    "paramReasons": [
+      "树冠缝隙漏下的阳光与阴暗林地反差极大，4K 30fps Active HDR 可同时保住丁达尔光束和青苔细节",
+      "林间满屏碎树叶，锐度必须调【低】，否则高锐度会让树叶边缘出现刺眼闪烁锯齿",
+      "森林无强风时把音频切回【立体声】，溪水潺潺与鸟鸣能让旅拍视频瞬间有治愈沉浸感"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "锐度调为【低】，EV -0.3，色彩【标准】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切换为【立体声】留住鸟鸣溪水声"
+      }
+    ],
+    "pitfalls": [
+      "树林中不要选高锐度，成千上万片细碎树叶叠加电子锐化会导致画质发脆发脏",
+      "从阴暗林间走出到明亮草坪时移动放慢，给自动曝光半秒平滑过渡时间"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "溪流/林间栈道纵向引导线 + 仰拍树冠",
+      "tips": [
+        "让蜿蜒的小溪或木栈道从画面底部中央延伸向远方，纵深感极强",
+        "多拍一段“仰头 45° 穿过树冠看阳光”的慢速仰拍，剪辑时当空镜转场绝美"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "贴近溪流或木栈道扶手低机位推进，利用蕨类植物擦过画面边缘当前景",
+      "movementSteps": [
+        "把相机放低至溪流上方约 30cm，先拍 3 秒静谧水流",
+        "缓缓向前匀速推进，让两侧树叶或石块从画面边角掠过",
+        "结尾缓慢抬头仰向树冠透光处，完成一组森林呼吸感长镜头"
+      ],
+      "gear": [
+        "短手柄/自拍杆"
+      ],
+      "postTip": "保留原声流水声作为背景白噪音，配轻柔钢琴/吉他纯音乐效果最佳。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/forest-stream-video.jpg",
+      "alt": "森林溪流与林荫阳光参考构图",
+      "searchQuery": "green forest stream sunlight nature path",
+      "fallbackQuery": "forest river green trees"
+    }
+  },
+  {
+    "id": "snow-mountain-day",
+    "title": "雪山与强反光雪景",
+    "subtitle": "白雪洁白通透不发灰，蓝天雪顶层次分明",
+    "mediaType": "video",
+    "category": "自然山海",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "雪山",
+      "下雪",
+      "雪景",
+      "雪地",
+      "冰川",
+      "冬天旅游",
+      "雪拍灰了",
+      "白雪",
+      "东北雪乡"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "+0.3 ~ +0.7",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动（若雪面偏蓝可手动 5500K）",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "拍远处雪峰细节可双击 2x",
+      "extraSwitch": "低温环境不用时将相机揣内衣兜保温"
+    },
+    "paramReasons": [
+      "摄影铁律“白加黑减”：雪地大面积反光会骗过自动测光把白雪拍成脏灰色，必须加 +0.3~+0.7 EV 才洁白",
+      "4K 30fps Active HDR 能在加亮雪地的同时压住天空高光，保留云朵纹理",
+      "如果画面有人像，打开人脸优先测光防止亮雪背景下脸部发黑"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 +0.3（大晴天满屏雪调 +0.7），按需开【人脸优先测光】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【降风噪】，打开【网格线】"
+      }
+    ],
+    "pitfalls": [
+      "千万别忘加 EV！很多小白雪景回来一看全是灰蒙蒙的，都是因为 EV 停在 0 或负值",
+      "零下 10°C 以下电池掉电加快，不拍时放进羽绒服内袋贴身保暖，从室外进暖气房前先装进密封袋防镜头起雾"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "冷暖撞色点缀 + 雪峰三分线",
+      "tips": [
+        "纯白雪景容易单调，把穿红/黄/橙色冲锋衣的人物、木屋或彩旗放在三分交叉点瞬间抓眼",
+        "侧光拍摄时雪地表面会有凹凸起伏的细腻阴影质感，比顺光更有立体感"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "稳定平移展现雪山延绵感，或贴近雪地仰拍踩雪特写",
+      "movementSteps": [
+        "先找前景（雾凇枝桠、雪地脚印或木栅栏）稳定构图",
+        "缓慢水平横移 6 秒，展现雪山宏大尺度",
+        "可蹲低贴近雪面拍一段人物从旁走过扬起雪花的近景镜头"
+      ],
+      "gear": [
+        "备用电池（贴身保温）",
+        "防雾布/擦镜布"
+      ],
+      "postTip": "如果雪地发蓝偏冷，在影石 App 中把色温稍微往右（暖色）拉 +5 即可恢复洁白。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/snow-mountain-day.jpg",
+      "alt": "晴天雪山与洁白雪景参考构图",
+      "searchQuery": "snowy mountain peak blue sky winter landscape",
+      "fallbackQuery": "snow mountain winter"
+    }
+  },
+  {
+    "id": "grassland-highway-video",
+    "title": "草原与绝美公路大片",
+    "subtitle": "风吹草低与延伸公路的电影级自由感",
+    "mediaType": "video",
+    "category": "自然山海",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "草原",
+      "公路",
+      "新疆",
+      "川西",
+      "青海湖",
+      "独库公路",
+      "内蒙古",
+      "自驾公路",
+      "马路大片"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "鲜艳",
+      "filter": "无（或清新滤镜）",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍远山牛羊可双击 2x",
+      "extraSwitch": "草原风极大，必开【降风噪】"
+    },
+    "paramReasons": [
+      "草原多为风大空旷的大晴天，4K 30fps Active HDR 可让大朵白云与翠绿草海同样鲜活",
+      "大面积草叶纹理密集，锐度设【低】防止草地闪烁刺眼",
+      "色彩选【鲜艳】让草原绿与蓝天对比更治愈，直出即大片"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "色彩选【鲜艳】，EV -0.3，锐度【低】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频务必切换为【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "严禁站在有车通行的公路中央长时间摆拍！只能在安全停车区/观景台边缘用长自拍杆伸出取景",
+      "高海拔草原紫外线与风都极大，切勿忘记开降风噪否则满视频呼呼风声"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "公路中线透视引导 + 低机位贴草推进",
+      "tips": [
+        "让笔直公路从屏幕底边向画面中心远山汇聚，形成强烈电影公路片视觉张力",
+        "在草地边把相机压低到离草尖 20cm 高度平推进，风吹草浪就在镜头眼前掠过"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "安全路肩处低机位俯贴地面，或用自拍杆举高拍开阔草原大视野",
+      "movementSteps": [
+        "站在公路安全观景台边缘，对准通向远山的公路中线",
+        "压低相机贴近路面或草丛，匀速缓慢向前推进 6 秒",
+        "也可拍一段车辆从镜头旁安全驶向远方的定机位空镜"
+      ],
+      "gear": [
+        "隐形自拍杆",
+        "擦镜布"
+      ],
+      "postTip": "搭配节奏舒缓的民谣或公路摇滚 BGM，把 3 秒远景 + 3 秒草丛低机位切着剪极具质感。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/grassland-highway-video.jpg",
+      "alt": "草原与笔直公路延伸向远山参考构图",
+      "searchQuery": "scenic highway grassland mountains road trip",
+      "fallbackQuery": "open road mountain grassland"
+    }
+  },
+  {
+    "id": "desert-dunes-sunset",
+    "title": "沙漠戈壁与沙丘光影",
+    "subtitle": "拍出沙脊刀锋般的明暗曲线与大漠孤烟感",
+    "mediaType": "photo",
+    "category": "自然山海",
+    "lighting": "日出日落",
+    "difficulty": "入门",
+    "aliases": [
+      "沙漠",
+      "沙丘",
+      "戈壁",
+      "鸣沙山",
+      "敦煌",
+      "骆驼",
+      "沙漠拍照",
+      "大漠"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "48MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "自然广角",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "手动 5800K（凸显金黄大漠质感）",
+      "colorProfile": "鲜艳",
+      "filter": "无（或徕卡鲜艳）",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍远处驼队可切 12MP 用 2x 清晰变焦",
+      "extraSwitch": "沙尘大时切勿开盖换电池或插拔卡"
+    },
+    "paramReasons": [
+      "手动 5800K 白平衡可把苍白黄沙渲染成浓烈高级的沙漠琥珀金",
+      "EV -0.3 让沙丘背阴面变深，沙脊线条呈现刀锋般一明一暗的强烈雕塑感",
+      "48MP 清晰记录风吹过沙面的每一道细密波纹"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 48MP（4:3）"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，白平衡 5800K，色彩【鲜艳】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【自然广角】保沙脊曲线自然"
+      }
+    ],
+    "pitfalls": [
+      "沙漠正午顶光拍出来全是一片平白黄沙毫无层次，一定要选清晨或日落前 1.5 小时的低角度侧光！",
+      "细沙极易钻进翻转屏铰链和按键缝，风起时避免反复翻折屏幕，回酒店用气吹清理不要硬擦镜头"
+    ],
+    "framing": {
+      "overlayDefault": "diagonal",
+      "compositionTitle": "S 形沙脊对角线 + 渺小人物/驼队点睛",
+      "tips": [
+        "让蜿蜒的沙脊线从左下角斜穿到右上角，把画面一分为二（一边亮金、一边暗影）",
+        "请同行者走到远处沙脊顶上留出剪影，用人物渺小反衬大漠浩瀚"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "蹲低贴近未踩踏的干净沙纹取景，避开脚印杂乱区域",
+      "movementSteps": [
+        "避开游客脚印区，寻找一道完整的斜向沙丘脊线",
+        "把太阳放在你的左手或右手 90° 侧方，沙丘阴阳面瞬间显现",
+        "等待人物或驼队走到沙脊高点剪影处立刻按下快门"
+      ],
+      "gear": [
+        "镜头气吹（防沙粒刮花）",
+        "密封防沙袋"
+      ],
+      "postTip": "可顺手拍几张 16:9 电影比例裁切图，极具《沙丘》大片既视感。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/desert-dunes-sunset.jpg",
+      "alt": "沙漠沙丘日落侧光曲线参考构图",
+      "searchQuery": "sand dunes desert sunset shadows lines",
+      "fallbackQuery": "desert dunes golden light"
+    }
+  },
+  {
+    "id": "waterfall-slowmo-video",
+    "title": "瀑布溪水飞溅慢动作",
+    "subtitle": "4K 120帧 4倍慢放，水花晶莹丝滑震撼",
+    "mediaType": "slowmo",
+    "category": "自然山海",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "瀑布",
+      "慢动作",
+      "水花",
+      "飞溅",
+      "升格",
+      "喷泉",
+      "跳跃慢动作",
+      "浪花慢放"
+    ],
+    "quickParams": {
+      "mode": "慢动作",
+      "resolution": "4K",
+      "fps": 120,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动（高帧率自动高速快门）",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "瀑布水雾大，裸机虽防水但拍前要擦净镜面水滴"
+    },
+    "paramReasons": [
+      "4K 120fps 可在 30fps 时间线上实现 4 倍超清慢动作，把奔腾坠落的每一颗水珠定格在空中",
+      "白色瀑布反光极强，EV -0.3 防止白花花的水幕过曝失去层次",
+      "慢动作需要充足进光，适合白天户外光线良好时使用"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【慢动作】模式"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 4K / 120fps（4倍慢放），防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，锐度【中】"
+      },
+      {
+        "gesture": "hardware",
+        "label": "物理准备",
+        "action": "擦净镜头表面飞溅的水雾，确认电池盖紧闭"
+      }
+    ],
+    "pitfalls": [
+      "慢动作模式下不录制音频，而且文件体积大，每次拍 5~8 秒（慢放后就是 20~32 秒）足够用了",
+      "不要在天黑或深暗树洞里拍 120fps，进光量只有 30fps 的四分之一会满屏噪点"
+    ],
+    "framing": {
+      "overlayDefault": "vertical_safe",
+      "compositionTitle": "低机位仰拍倾泻感 + 留足底部水潭溅射",
+      "tips": [
+        "如果发抖音/小红书，建议把相机竖过来装，或者用广角居中留足瀑布从顶到底的纵深",
+        "蹲低靠近瀑布落水潭边缘仰拍，能同时拍到高崖坠落感与腾空水雾"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "靠近观景台低位微仰，双手稳握如雕塑般不动或极缓上仰",
+      "movementSteps": [
+        "擦干镜头水雾，对准瀑布与水潭交界处",
+        "按快门录制 5~6 秒，期间相机保持静止或极其缓慢地自下而上抬头",
+        "人物也可以在前景抛水花或跃起，4倍慢放充满映画感"
+      ],
+      "gear": [
+        "防水擦镜布",
+        "短手柄"
+      ],
+      "postTip": "在影石 App 剪辑时可做“前半段 1x 正常速 → 瀑布水花炸开瞬间切 0.25x 慢放”的变速卡点！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/waterfall-slowmo-video.jpg",
+      "alt": "瀑布飞流直下水花慢动作参考构图",
+      "searchQuery": "waterfall splashing water nature cliff",
+      "fallbackQuery": "waterfall forest water"
+    }
+  },
+  {
+    "id": "cherry-blossom-flowers-photo",
+    "title": "春日樱花/油菜花海人景",
+    "subtitle": "2x 清晰变焦避开路人，花瓣粉嫩通透",
+    "mediaType": "photo",
+    "category": "季节天气",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "樱花",
+      "赏花",
+      "油菜花",
+      "花海",
+      "春天",
+      "桃花",
+      "郁金香",
+      "拍花",
+      "公园拍照"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "12MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "+0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "清新（或无）",
+      "sharpness": "低",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "强烈推荐：双击屏幕开 2x 清晰变焦！",
+      "extraSwitch": "开启人脸优先测光"
+    },
+    "paramReasons": [
+      "赏花景点人山人海，用 12MP + 双击 2x 清晰变焦可瞬间裁掉旁边杂乱游客，制造花枝扑面的空间压缩感",
+      "EV +0.3 让粉白樱花和人物皮肤呈现出日系明亮清新的通透感，避免花朵灰暗",
+      "去畸变 + 低锐度让人像脸型自然柔和"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 12MP（以启用 2x 清晰变焦）"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 +0.3，锐度【低】，开启【人脸优先测光】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变 (Dewarp)】"
+      },
+      {
+        "gesture": "double_tap",
+        "label": "双击屏幕中央",
+        "action": "切换至 2x 清晰变焦，避开周围杂乱人群"
+      }
+    ],
+    "pitfalls": [
+      "不要站远用超广角拍一排人头和光秃树干，走近花枝、低机位仰拍以蓝天和花冠为背景才出片",
+      "请文明赏花，不要拉扯花枝，可以用镜头贴近低垂的自然花朵当前景虚化"
+    ],
+    "framing": {
+      "overlayDefault": "frame",
+      "compositionTitle": "贴花仰拍蓝天背景 + 花枝前景框架",
+      "tips": [
+        "让相机离一簇低垂的花朵只有 15cm 做画面边角前景，穿过花缝拍站在后面的人物，层次感秒变微单效果",
+        "蹲低仰拍，直接用满屏盛开的樱花和湛蓝天空填满背景，彻底过滤地面游客"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "蹲低穿过前景花枝微仰拍摄，翻转屏翻起方便低角度构图",
+      "movementSteps": [
+        "找一枝低垂的花丛，将镜头贴近花瓣边缘做柔美前景框",
+        "让被拍者站在花后 1~2 米处微笑回眸或轻嗅花香",
+        "双击 2x 清晰变焦定格构图，连拍 2~3 张选最自然表情"
+      ],
+      "gear": [
+        "短手柄",
+        "浅色穿搭更配花海"
+      ],
+      "postTip": "可尝试在影石 App 叠加少许日系清新调色，粉白花瓣更柔和。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/cherry-blossom-flowers-photo.jpg",
+      "alt": "春日樱花与晴天蓝天构图参考",
+      "searchQuery": "cherry blossom pink flowers spring blue sky",
+      "fallbackQuery": "cherry blossoms spring park"
+    }
+  },
+  {
+    "id": "autumn-foliage-video",
+    "title": "秋日红叶与银杏大道",
+    "subtitle": "金黄枫红浓郁治愈，逆光叶片透亮如琉璃",
+    "mediaType": "video",
+    "category": "季节天气",
+    "lighting": "日出日落",
+    "difficulty": "入门",
+    "aliases": [
+      "红叶",
+      "枫叶",
+      "银杏",
+      "秋天",
+      "秋景",
+      "落叶",
+      "金黄",
+      "森林公园秋天"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "手动 5500K（让红黄叶更浓郁暖亮）",
+      "colorProfile": "鲜艳",
+      "filter": "无（或徕卡鲜艳/复古滤镜）",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍透光单叶特写可双击 2x",
+      "extraSwitch": "立体声留住踩落叶沙沙声"
+    },
+    "paramReasons": [
+      "手动白平衡 5500K + 色彩【鲜艳】让银杏黄与枫叶红饱满浓郁不发淡",
+      "斜阳光穿透枫叶反差大，4K 30fps Active HDR 完美呈现逆光红叶的发光通透感",
+      "满树密集落叶调低锐度画面才柔顺高级"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "色彩选【鲜艳】，白平衡 5500K，EV -0.3，锐度【低】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【立体声】录制落叶沙沙声"
+      }
+    ],
+    "pitfalls": [
+      "不要挑大中午太阳在头顶时拍红叶，下午 3~5 点低斜阳光打透叶片时才发光通透",
+      "拍完记得把 5500K 手动白平衡切回自动"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "落叶大道纵深引导 + 逆光仰拍金黄树顶",
+      "tips": [
+        "站在银杏大道中央一侧，让满地金色落叶与两排树干形成通道引导线",
+        "贴近地面拍脚踩落叶特写，再缓慢抬头拉升至金黄树冠，转场极其治愈"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "先低机位贴地拍落叶与脚步，再流畅平推或仰拍树冠",
+      "movementSteps": [
+        "蹲低镜头离满地银杏叶 20cm，沿着道路向前匀速慢推 5 秒",
+        "抬头逆光对准透光的枫叶枝头，双击 2x 清晰变焦拍 4 秒微风摇曳特写",
+        "让同伴捧起一把落叶抛向空中（可临时切 4K 60fps 拍慢放镜头）"
+      ],
+      "gear": [
+        "迷你手柄"
+      ],
+      "postTip": "保留踩在干落叶上的沙沙原声，比纯配乐更有秋日临场感。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/autumn-foliage-video.jpg",
+      "alt": "秋日金黄银杏与红叶大道参考构图",
+      "searchQuery": "autumn golden yellow foliage trees road path",
+      "fallbackQuery": "autumn trees red leaves road"
+    }
+  },
+  {
+    "id": "foggy-sea-of-clouds",
+    "title": "高山云海与晨雾仙境",
+    "subtitle": "保住翻涌云海丝绸层次，不拍成一片白雾",
+    "mediaType": "video",
+    "category": "季节天气",
+    "lighting": "日出日落",
+    "difficulty": "入门",
+    "aliases": [
+      "云海",
+      "晨雾",
+      "大雾",
+      "山顶云海",
+      "黄山",
+      "武功山",
+      "峨眉山",
+      "泰山",
+      "仙境"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "手动 5400K（晨曦微暖不惨白）",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍云海露出的孤峰可双击 2x",
+      "extraSwitch": "高山水汽重，随时检查镜头防雾"
+    },
+    "paramReasons": [
+      "云海极容易过曝变成一片死白，EV -0.3 + 4K 30fps Active HDR 可清晰保留云浪的暗灰与亮白层次",
+      "山顶清晨风大，必开降风噪",
+      "低锐度让云雾更绵密如丝绸般顺滑"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，锐度【低】，白平衡 5400K"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【降风噪】，开启【网格线】"
+      }
+    ],
+    "pitfalls": [
+      "山顶气温低湿度大，镜头容易瞬间起一层薄雾，拍每条前都要瞄一眼镜面",
+      "云海实时流速其实很慢，除了拍普通视频外强烈建议架起三脚架顺手拍一段延时摄影（场景 #49）！"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "暗色山峰前景压角 + 漫无边际云海",
+      "tips": [
+        "不要只拍白茫茫云层，把山顶松树、栏杆或深色山脊压在画面底部 1/3 做暗前景，瞬间衬托出云海层次",
+        "如果云海正从山坳翻滚而出，稳住机位录制 10 秒让观众看清流动"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "在观景台高处稳持水平横移，或固定在栏杆/三脚架上拍摄",
+      "movementSteps": [
+        "找一棵松枝或山脊做左下/右下前景锚点",
+        "稳稳水平缓移 8 秒扫过翻涌云海与远处露出云层的群峰",
+        "有条件的话再架起三脚架切【延时摄影】录 10 分钟云海奔涌"
+      ],
+      "gear": [
+        "迷你三脚架",
+        "镜头擦镜布"
+      ],
+      "postTip": "后期可轻微增加“清晰度/去雾”让远处山影轮廓更立体。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/foggy-sea-of-clouds.jpg",
+      "alt": "高山云海与清晨薄雾山峰参考构图",
+      "searchQuery": "mountain sea of clouds sunrise mist peaks",
+      "fallbackQuery": "foggy mountains clouds sunrise"
+    }
+  },
+  {
+    "id": "rainy-street-reflection",
+    "title": "雨天城市街道与水洼倒影",
+    "subtitle": "利用 Ace Pro 裸机防水，把下雨天拍成王家卫大片",
+    "mediaType": "video",
+    "category": "季节天气",
+    "lighting": "柔和阴天",
+    "difficulty": "进阶",
+    "aliases": [
+      "下雨",
+      "雨天",
+      "雨水",
+      "倒影",
+      "水洼",
+      "雨景",
+      "撑伞",
+      "旅游下雨怎么办"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "手动 4600K（清冷雨天电影色调）",
+      "colorProfile": "标准",
+      "filter": "暗调 / 城市（或徕卡单色）",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "防闪烁",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "确认电池盖与 USB 盖锁死（裸机防雨）；天黑后改切纯净夜景"
+    },
+    "paramReasons": [
+      "Ace Pro 裸机 10 米防水，下雨天别人收相机时正是你拍惊艳大片的好机会！",
+      "白平衡偏冷至 4600K + EV -0.3 让湿漉漉的柏油路和霓虹倒影充满清冷电影质感",
+      "立体声保留雨滴打在伞面和地面的滴答声，氛围感直接封神"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "硬件防水检查",
+        "action": "确认电池盖和接口盖完全锁死，无橙色露出"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "白天选【普通录像】；傍晚天黑立刻切【纯净夜景】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，白平衡 4600K，曝光预设选【防闪烁】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【立体声】收雨声"
+      }
+    ],
+    "pitfalls": [
+      "千万不要让雨滴长时间挂在镜头正中间导致画面糊掉，尽量站在屋檐或雨伞下伸出镜头，并随时吹掉/擦掉水珠",
+      "傍晚暗光雨夜别留恋普通录像，马上切【纯净夜景 (PureVideo)】才够纯净"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "极低贴水镜面对称 + 透明雨伞前景",
+      "tips": [
+        "把相机倒过来拿（镜头贴近地面水洼仅 5cm！），水里的建筑、招牌和行人倒影立刻成为大片主角",
+        "买一把透明雨伞当道具，水珠挂在伞面上作为前景拍街景非常出片"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "蹲低倒持相机让镜头紧贴水洼表面，翻转屏朝上轻松看清倒影",
+      "movementSteps": [
+        "在街道找一滩能映出招牌或建筑的大水洼",
+        "将镜头放低至离水面 5~10cm，先定拍雨滴在水面激起的涟漪 4 秒",
+        "慢慢抬升镜头从水面倒影平滑过渡到真实街道行人，教科书级运镜！"
+      ],
+      "gear": [
+        "透明雨伞",
+        "吸水擦镜布"
+      ],
+      "postTip": "倒持拍摄时 Ace Pro 会自动旋转画面方向，无需担心成片倒置。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/rainy-street-reflection.jpg",
+      "alt": "雨天街道水洼倒影与雨伞参考构图",
+      "searchQuery": "rainy city street puddle reflection umbrella",
+      "fallbackQuery": "rain street reflection night"
+    }
+  },
+  {
+    "id": "overcast-cloudy-day",
+    "title": "阴天多云灰蒙蒙天气补救",
+    "subtitle": "把不好看的白灰天空藏起来，画面依旧高级出彩",
+    "mediaType": "video",
+    "category": "季节天气",
+    "lighting": "柔和阴天",
+    "difficulty": "入门",
+    "aliases": [
+      "阴天",
+      "多云",
+      "天气不好",
+      "天灰蒙蒙",
+      "没太阳",
+      "阴沉",
+      "拯救废片"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "手动 5400K（给灰冷阴天加一丝暖意）",
+      "colorProfile": "鲜艳",
+      "filter": "徕卡鲜艳 / 复古 / 胶片（按风格选）",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "强烈推荐 2x 清晰变焦拍中近景细节！",
+      "extraSwitch": "构图少拍天空，多拍色彩丰富的建筑/人文/人像"
+    },
+    "paramReasons": [
+      "阴天光线极其柔和没有丑陋的脸部阴影，其实是拍人像和色彩细节的绝佳天然柔光箱！",
+      "选【鲜艳】或内置复古/徕卡滤镜 + 5400K 暖色微调，立刻告别惨淡灰蒙感",
+      "用去畸变 + 2x 变焦聚焦局部建筑、小店招牌、鲜花和人物，把难看的白灰天空排在画外"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "色彩选【鲜艳】或加【徕卡/复古滤镜】，EV -0.3，白平衡 5400K"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变】，必要时双击屏幕开 2x 避开天空"
+      }
+    ],
+    "pitfalls": [
+      "阴天最大的错就是抬头拍大面积死白天空！天空占比一定控制在画面 1/5 以内甚至完全不拍天",
+      "不要死磕纯风景大远景，转而拍人文街景、门窗细节、彩色招牌、人物近景效果立竿见影"
+    ],
+    "framing": {
+      "overlayDefault": "frame",
+      "compositionTitle": "避开白灰天空 + 色彩主体/局部细节构图",
+      "tips": [
+        "压低镜头角度多拍地面石板路、水面倒影、彩色墙面、咖啡店橱窗和街头行人",
+        "利用门框、桥洞或树枝遮挡上方灰白天际，画面立刻紧凑高级"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "平视或略俯拍，多用中近景和 2x 清晰变焦捕捉局部故事感",
+      "movementSteps": [
+        "寻找街道上色彩鲜艳的元素（红墙、黄车、彩招牌、人物亮色穿搭）",
+        "略微压低镜头减少天空入镜比例",
+        "缓慢水平横移或缓慢拉近拍摄局部特写，搭配滤镜立刻有杂志质感"
+      ],
+      "gear": [
+        "迷你手柄"
+      ],
+      "postTip": "阴天素材非常适合套用影石 App 里的电影青橙或黑白人文滤镜，质感秒变大片。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/overcast-cloudy-day.jpg",
+      "alt": "阴天柔和光线彩色街景避天构图参考",
+      "searchQuery": "colorful street alley overcast moody travel",
+      "fallbackQuery": "european old street colorful houses"
+    }
+  },
+  {
+    "id": "city-landmark-architecture-photo",
+    "title": "晴天城市地标与高楼建筑",
+    "subtitle": "去畸变横平竖直不歪楼，48MP 建筑美学",
+    "mediaType": "photo",
+    "category": "城市人文",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "建筑",
+      "高楼",
+      "地标",
+      "城市建筑",
+      "东方明珠",
+      "大教堂",
+      "拍楼歪了",
+      "对称建筑",
+      "打卡地标"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "48MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或徕卡自然/黑白）",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "必开【九宫格网格线】校准垂直建筑边缘"
+    },
+    "paramReasons": [
+      "运动相机广角默认有弧形弯曲，拍建筑必须选【去畸变 (Dewarp)】，大楼线条才会笔直庄重",
+      "晴天选 48MP 连远方大楼玻璃幕墙和雕花细节都纤毫毕现",
+      "EV -0.3 保住玻璃反光与云层高光细节"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 48MP（4:3）"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "务必切换为【去畸变 (Dewarp)】！"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，锐度【中】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "开启【网格线】对齐建筑垂直边"
+      }
+    ],
+    "pitfalls": [
+      "千万别用运动广角拍摩天大楼或古建筑，边缘柱子会被拉弯成弧形香蕉楼",
+      "如果太靠近大楼硬仰拍导致楼顶向中间汇聚太严重，退后 20 米再拍比例更协调"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "严格中心对称 + 垂直网格线校准",
+      "tips": [
+        "站在建筑中轴线正前方，让建筑中心严格落在屏幕正中，左右对称极度舒适",
+        "想拍超震撼摩天大楼，也可走到楼脚下完全 90° 朝天垂直仰拍，利用楼宇围合出几何天空框"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "退后找到开阔机位平视对齐网格竖线，或利用广场水池拍对称倒影",
+      "movementSteps": [
+        "退后到完整容纳建筑顶部且留有呼吸天空的距离",
+        "左右移动几步让建筑中轴严格居中，对照九宫格竖线摆平机身",
+        "稳持按下快门，顺手拍一张横屏和一张相机竖拿的竖屏备用"
+      ],
+      "gear": [
+        "擦镜布"
+      ],
+      "postTip": "手机相册自带“垂直透视矫正”微调 2 秒即可让建筑像移轴镜头般工整。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/city-landmark-architecture-photo.jpg",
+      "alt": "晴天城市地标建筑对称构图参考",
+      "searchQuery": "city landmark architecture symmetry blue sky",
+      "fallbackQuery": "modern skyscraper architecture city"
+    }
+  },
+  {
+    "id": "city-walk-street-video",
+    "title": "城市漫步 CityWalk 扫街",
+    "subtitle": "自然不晕眩的街头生活感，随走随拍记录旅行",
+    "mediaType": "video",
+    "category": "城市人文",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "扫街",
+      "citywalk",
+      "逛街",
+      "压马路",
+      "城市漫步",
+      "街头",
+      "旅游记录",
+      "散步视频"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或徕卡自然/城市滤镜）",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "看到远处特色招牌双击 2x 抓拍",
+      "extraSwitch": "可开启【预录制】防错过街头偶发趣事"
+    },
+    "paramReasons": [
+      "城市街道一半太阳一半大楼阴影，4K 30fps Active HDR 防止进出阴影时画面明暗剧烈闪烁",
+      "自然广角最接近人眼视角，拍街道建筑和路人既开阔又不变形",
+      "标准防抖足以化解步行颠簸，同时保留舒服的散步呼吸节奏"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，锐度【低】，色彩【标准】或套【徕卡自然】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【自然广角】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "不要一按录制就举着走 10 分钟不关，后期根本剪不动！改成每到一个好看街角录 5~8 秒短镜头",
+      "走路时脚后跟先着地轻走（“忍者步”），能消除 90% 上下点头的脚步抖动"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "街道纵深景别组合（远景+中景+特写）",
+      "tips": [
+        "记住剪辑万能公式：1 条街道大景（交代在哪）+ 1 条路牌/电车/店门 2x 特写 + 1 条行走第一视角",
+        "善用十字路口斑马线、树荫、电车轨道作为画面纵深引导线"
+      ],
+      "positionType": "chest_pov",
+      "positionDesc": "胸前手持小手柄或磁吸挂脖，自然低调不打扰路人",
+      "movementSteps": [
+        "街口定机位拍 5 秒有轨电车或行人穿过斑马线",
+        "双手稳持于胸前，采用轻缓步伐匀速向前行走录制 6 秒",
+        "发现可爱招牌、路牌或街头艺人在不打扰的前提下双击 2x 补一条 4 秒特写"
+      ],
+      "gear": [
+        "迷你三脚架手柄",
+        "磁吸挂脖支架（解放双手）"
+      ],
+      "postTip": "把 8~10 条 5 秒的街头片段拼起来，就能剪出极具电影感的 1 分钟旅行 Vlog。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/city-walk-street-video.jpg",
+      "alt": "城市漫步街道与电车行人参考构图",
+      "searchQuery": "city street walk urban sunlight buildings tram",
+      "fallbackQuery": "city street sunlight pedestrians"
+    }
+  },
+  {
+    "id": "ancient-town-alley-photo",
+    "title": "古镇水乡与石板小巷",
+    "subtitle": "青砖黛瓦与河道小桥，质感古韵大片",
+    "mediaType": "photo",
+    "category": "城市人文",
+    "lighting": "柔和阴天",
+    "difficulty": "入门",
+    "aliases": [
+      "古镇",
+      "水乡",
+      "江南",
+      "乌镇",
+      "丽江",
+      "平遥",
+      "凤凰",
+      "老街",
+      "小巷",
+      "胡同"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "48MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "复古 / 徕卡永恒（按喜好选）",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍飞檐牌匾可切 12MP 用 2x",
+      "extraSwitch": "开启九宫格网格线"
+    },
+    "paramReasons": [
+      "古镇窄巷两旁全是木门和砖墙，【去畸变】确保古老门廊笔直不弯曲",
+      "EV -0.3 压暗些许亮度，凸显青石板的沧桑质感与红灯笼暖光",
+      "48MP 清晰捕捉瓦片、木雕花窗和河面波纹"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 48MP（4:3）"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "切至【去畸变 (Dewarp)】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，可尝试套用【复古】或【徕卡】滤镜"
+      }
+    ],
+    "pitfalls": [
+      "热门古镇上午 10 点后全是人头，要么清晨 7~8 点拍空巷晨曦，要么抬头拍屋檐灯笼避开人群",
+      "别让大面积惨白阴天占据上方画面，用门洞或飞檐压住顶角"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "石板深巷引导线 + 拱桥水面倒影框",
+      "tips": [
+        "站在古巷中轴略偏低位置，让青石板路与两排马头墙向深处聚拢，等一位行人走进深处按下快门",
+        "在水乡河岸边低拍石拱桥，桥洞与水面倒影会拼成一个完美的圆环！"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "贴近河岸栏杆或窄巷低位取景，把桥洞倒影或深巷透视收入框内",
+      "movementSteps": [
+        "找一座拱桥或挂满灯笼的窄巷，打开网格线摆正水平",
+        "等待游船摇橹进入桥洞中央，或等一位撑伞行人走到远方消失点",
+        "稳持快门拍摄，横竖各留一张"
+      ],
+      "gear": [
+        "擦镜布"
+      ],
+      "postTip": "古镇照片稍微降低一点整体饱和度、保留红灯笼暖色，高级胶片感扑面而来。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/ancient-town-alley-photo.jpg",
+      "alt": "古镇水乡拱桥小巷参考构图",
+      "searchQuery": "chinese ancient water town canal bridge alley",
+      "fallbackQuery": "historic old town stone alley canal"
+    }
+  },
+  {
+    "id": "temple-palace-cultural",
+    "title": "寺庙古建与红墙光影",
+    "subtitle": "朱红宫墙、飞檐斗拱与斑驳树影的东方美学",
+    "mediaType": "photo",
+    "category": "城市人文",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "寺庙",
+      "故宫",
+      "红墙",
+      "古建筑",
+      "宫殿",
+      "道观",
+      "飞檐",
+      "中式建筑",
+      "汉服拍照"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "48MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "手动 5400K（让红墙金瓦更温润浓郁）",
+      "colorProfile": "鲜艳",
+      "filter": "无（或徕卡鲜艳/永恒）",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍檐角脊兽可切 12MP 用 2x",
+      "extraSwitch": "顶部下滑关闭【提示音】，尊重宗教场所礼仪"
+    },
+    "paramReasons": [
+      "古建门框与梁柱横平竖直，选【去畸变】才显得庄严大气不歪斜",
+      "EV -0.3 让朱红墙面沉稳饱满不过曝，树影打在红墙上的明暗线条清晰动人",
+      "进入寺庙随手关闭相机快门提示音，安静文明拍摄"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "关闭【系统提示音】，打开【网格线】"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 48MP（4:3）"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "切至【去畸变 (Dewarp)】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，色彩【鲜艳】，白平衡 5400K"
+      }
+    ],
+    "pitfalls": [
+      "佛殿内严禁对佛像拍照，请严格遵守景区告示，只在室外院落、红墙、飞檐与回廊取景",
+      "拍屋檐时别把大堆电线杆和空调外机框进去，走近微仰以纯蓝天衬托金黄琉璃瓦"
+    ],
+    "framing": {
+      "overlayDefault": "frame",
+      "compositionTitle": "朱门窗棂画中画框式构图 + 飞檐切角",
+      "tips": [
+        "站在大门或月亮门内侧 1 米，用深色门框把外面的宫殿、红墙和蓝天框成一幅画",
+        "下午 3~4 点斜阳打在红墙上时，拍半墙树影+半墙暖光最显禅意"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "借助廊柱、门框对称构图，或贴近红墙沿墙面斜向取景",
+      "movementSteps": [
+        "找到一扇打开的红漆木门或回廊，利用两侧门框形成对称框架",
+        "开启网格线确保门柱绝对垂直",
+        "等游人走过门外阳光处或完全空镜瞬间按下快门"
+      ],
+      "gear": [
+        "擦镜布"
+      ],
+      "postTip": "穿素白、浅米或新中式服装站在红墙树影旁，人物占画面 1/4 留白极大片。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/temple-palace-cultural.jpg",
+      "alt": "中式古建筑红墙飞檐与光影构图参考",
+      "searchQuery": "chinese temple palace red wall architecture roof",
+      "fallbackQuery": "forbidden city temple roof red wall"
+    }
+  },
+  {
+    "id": "museum-gallery-indoor",
+    "title": "博物馆与美术馆室内暗光",
+    "subtitle": "消除射灯频闪黑纹，低噪记录绝美文物展品",
+    "mediaType": "video",
+    "category": "城市人文",
+    "lighting": "室内暗光",
+    "difficulty": "入门",
+    "aliases": [
+      "博物馆",
+      "美术馆",
+      "看展",
+      "文物",
+      "室内暗光",
+      "展厅",
+      "画展",
+      "灯光闪烁",
+      "黑条纹"
+    ],
+    "quickParams": {
+      "mode": "纯净夜景 (PureVideo)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "低"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "防闪烁",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍展柜内文物细节双击 2x 清晰变焦",
+      "extraSwitch": "顶部下滑关闭【指示灯】与【提示音】，严禁开补光灯"
+    },
+    "paramReasons": [
+      "博物馆展厅光线极暗且射灯集中，【纯净夜景】4K30 既降噪又能把暗背景压黑、让聚光文物晶莹通透",
+      "展厅 LED 射灯常引发频闪黑条纹，曝光预设选【防闪烁】一招根治",
+      "防抖选【低】且缓慢平移，大幅减少暗光下电子防抖产生的边缘拖影"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "关闭【提示音】和【指示灯】（防玻璃反光+守礼仪）"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "暗光展厅切【纯净夜景】；若展厅很亮改切【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖选【低】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "曝光预设选【防闪烁】，EV -0.3，锐度【低】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变】，近拍展品可双击 2x"
+      }
+    ],
+    "pitfalls": [
+      "绝对不要用自拍杆在博物馆内挥舞（绝大多数场馆禁用自拍杆和闪光灯），直接单手或双手轻握机身拍摄",
+      "拍展柜里的文物时最怕把你自己和背后走廊灯光映在玻璃上，记得关掉机身前红灯、稍微斜一点角度或贴近玻璃（不触碰）拍"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "暗黑留白聚光主体 + 极缓横移欣赏",
+      "tips": [
+        "将文物或画作放在中心或三分点，深暗展柜背景能自然突出主角",
+        "机身尽量靠近玻璃（保留 2~3cm 安全距离不碰玻璃）或穿深色衣服，能显著减少玻璃反光"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "徒手贴近胸前稳持，不带自拍杆，动作极轻极慢",
+      "movementSteps": [
+        "先站在展柜前找到无反光的斜角机位",
+        "双击屏幕开启 2x 清晰变焦，对准文物局部纹饰或全貌",
+        "屏气极其缓慢地横移或微幅推进 5 秒，像纪录片一样质感爆棚"
+      ],
+      "gear": [
+        "擦镜布（禁止带自拍杆入馆）"
+      ],
+      "postTip": "先拍展品文字说明牌 2 秒再拍文物，回家剪辑时就不会忘记这件国宝叫什么名字！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/museum-gallery-indoor.jpg",
+      "alt": "博物馆暗光聚光文物展厅参考构图",
+      "searchQuery": "museum gallery exhibition dark lighting art",
+      "fallbackQuery": "art museum gallery interior lighting"
+    }
+  },
+  {
+    "id": "neon-city-night-video",
+    "title": "霓虹都市夜景扫街",
+    "subtitle": "一代 Ace Pro 王牌纯净夜景，暗部干净灯光不炸",
+    "mediaType": "video",
+    "category": "城市人文",
+    "lighting": "夜晚灯光",
+    "difficulty": "入门",
+    "aliases": [
+      "夜景",
+      "晚上拍",
+      "天黑拍不清",
+      "夜景模糊",
+      "霓虹灯",
+      "城市夜景",
+      "夜晚扫街",
+      "重庆洪崖洞",
+      "外滩夜景"
+    ],
+    "quickParams": {
+      "mode": "纯净夜景 (PureVideo)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "手动 4200K（赛博冷峻）或 自动",
+      "colorProfile": "标准",
+      "filter": "无（或城市/暗调滤镜）",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "防闪烁",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍高空霓虹招牌可双击 2x",
+      "extraSwitch": "开机必擦镜头防路灯拉丝眩光"
+    },
+    "paramReasons": [
+      "这是 Ace Pro 最强杀手锏！切到【纯净夜景】调用 5nm AI 芯片实时降噪，把普通运动相机甩开几条街",
+      "EV -0.3 压住刺眼灯箱和车大灯防止变成一团白球，同时保留霓虹饱和色彩",
+      "ISO 上限锁在 1600 且锐度调【低】，夜空纯净黑透不长雪花噪点"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "立刻切至【纯净夜景 (PureVideo)】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 4K / 30fps、16:9，防抖选【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，ISO 上限 1600，锐度【低】，曝光预设【防闪烁】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【广角】或【自然广角】"
+      }
+    ],
+    "pitfalls": [
+      "千万不要在晚上跑步狂晃或急转镜头！暗光快门较慢，剧烈抖动会让防抖产生明显的“路灯重影/拖影果冻”",
+      "一代 Ace Pro 纯净夜景最高 4K 30fps；不要为了追求 60fps 切回普通录像，那样夜晚画质会断崖式变差"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "斑马线与车流纵深引导 + 霓虹上下层次",
+      "tips": [
+        "站在人行横道一侧或天桥上，让车灯流光和两边霓虹招牌向画面中心聚拢",
+        "寻找玻璃橱窗或大理石地面倒影，让霓虹色彩铺满上下半屏"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "双手稳握小手柄贴紧胸口，以匀速慢步前行，手腕锁死不乱晃",
+      "movementSteps": [
+        "擦净镜头，站定斑马线或商业街口先固定录 3 秒流动人潮",
+        "小碎步慢速平稳向前推进 6 秒，避免左右剧烈摆动",
+        "对准绚丽灯牌或楼宇停稳 2 秒再按停止键"
+      ],
+      "gear": [
+        "迷你三脚架手柄（强烈推荐）",
+        "擦镜布（防灯光眩光）"
+      ],
+      "postTip": "如果觉得某段夜间行走仍有轻微脚步晃动，站定拍 5 秒空镜+慢推往往比边走边拍高级十倍。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/neon-city-night-video.jpg",
+      "alt": "都市霓虹灯夜景街道参考构图",
+      "searchQuery": "neon city street night lights cyber urban",
+      "fallbackQuery": "tokyo night street neon lights"
+    }
+  },
+  {
+    "id": "city-night-landmark-photo",
+    "title": "城市灯光地标夜景打卡",
+    "subtitle": "12MP 四合一高进光，建筑灯光锐利夜空纯净",
+    "mediaType": "photo",
+    "category": "城市人文",
+    "lighting": "夜晚灯光",
+    "difficulty": "入门",
+    "aliases": [
+      "夜景拍照",
+      "晚上拍照",
+      "外滩拍照",
+      "夜景照片",
+      "城市灯光照",
+      "晚上拍模糊",
+      "夜拍地标"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "12MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或城市/徕卡滤镜）",
+      "sharpness": "低",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍远岸摩天楼可双击 2x",
+      "extraSwitch": "建议设 3 秒倒计时防止按快门瞬间的手抖"
+    },
+    "paramReasons": [
+      "夜晚拍照切记选 12MP 而非 48MP！12MP 启用大像素四合一，进光面积翻 4 倍，夜空噪点骤降",
+      "去畸变让江岸高楼和古塔灯光笔直挺拔",
+      "EV -0.3 守住大厦 LED 屏幕字体和灯光色彩不过曝成白板"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 12MP（4:3，夜拍画质优于 48MP）"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变 (Dewarp)】防建筑倾斜"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，锐度【低】"
+      }
+    ],
+    "pitfalls": [
+      "夜晚快门速度会变慢，按快门那一下手指稍微一抖整张照片就糊了！尽量把机身靠在江边栏杆、石墩或迷你三脚架上",
+      "不要挑凌晨全黑后才拍，最佳夜景时间是天刚黑但还没完全黑透的蓝调末尾（亮灯后前 40 分钟）"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "江面倒影对称 + 亮灯天际线压中线",
+      "tips": [
+        "拍江景/湖景夜景时，把水岸线放在画面正中 50%，上方亮灯建筑与下方水中倒影形成绝美镜面",
+        "把机身稳稳压在观景台石栏杆上当天然三脚架，画面锐利度飙升"
+      ],
+      "positionType": "tripod_fixed",
+      "positionDesc": "放置在迷你三脚架上或紧贴江边栏杆稳固支撑，切忌悬空单手随手按",
+      "movementSteps": [
+        "找一处平稳石墩/栏杆或支起迷你脚架，打开网格线校准水平",
+        "擦干镜头指纹，对准倒影与建筑群构图",
+        "轻按快门（或开启 3 秒倒计时松开手）确保零抖动成片"
+      ],
+      "gear": [
+        "迷你三脚架",
+        "擦镜布"
+      ],
+      "postTip": "可开启 DNG RAW+JPG 格式，方便后期手机 Lightroom 精修高光灯光。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/city-night-landmark-photo.jpg",
+      "alt": "城市江岸灯光地标夜景与倒影参考构图",
+      "searchQuery": "city skyline night reflection river lights",
+      "fallbackQuery": "city night lights skyline bridge"
+    }
+  },
+  {
+    "id": "solo-walking-vlog",
+    "title": "单人手持边走边拍 Vlog",
+    "subtitle": "翻转屏看自己构图，人脸红润声音清晰不晕镜",
+    "mediaType": "video",
+    "category": "人像Vlog",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "vlog",
+      "自拍视频",
+      "边走边拍",
+      "旅拍vlog",
+      "一个人旅游",
+      "口播",
+      "自拍录像",
+      "日常记录"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或清新滤镜）",
+      "sharpness": "低",
+      "audio": "指向性收音",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "上翻 180° 触摸屏自拍预览；户外风大时音频改切【降风噪】"
+    },
+    "paramReasons": [
+      "Ace Pro 的 2.4 寸大翻转屏是 Vlog 神器，180° 上翻随时盯着画面绝不切头",
+      "4K 30fps Active HDR +【人脸优先测光】让你走在树荫和烈日交替的街道上，脸始终明亮自然",
+      "锐度调【低】自带轻微柔肤感，不显毛孔和法令纹；指向性收音突出你说话的人声"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "翻转屏幕",
+        "action": "将 2.4 寸触摸屏向上翻转 180° 朝向自己"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】（如需同步发抖音竖屏可改选【自由比例录像】）"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "打开【人脸优先测光】，锐度调【低】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "安静街道选【指向性收音】，有风立刻切【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "自拍说话时眼睛要看【镜头】而不是一直盯着旁边的翻转屏，否则成片眼神飘忽像斜视",
+      "自拍杆别举得离脸太近（小于 30cm 会把鼻子拉大），伸出 50~70cm 脸小景大最上镜！"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "人放三分之一侧 + 留 2/3 展示身后风景",
+      "tips": [
+        "不要把大脸死死怼在正中间挡住身后名胜古迹！把人放在画面左/右三分线上，另一侧大方展示风景",
+        "镜头略高于眼睛 5~10cm 微微俯拍，显脸小、消除双下巴，同时能看清身后街道"
+      ],
+      "positionType": "selfie_arm",
+      "positionDesc": "短自拍杆伸出一臂距离（约 60cm），相机略高于眉毛微俯 10° 朝自己",
+      "movementSteps": [
+        "打开翻转屏，把自己放在左/右侧三分线，头顶留一指呼吸空间",
+        "开口说话前看一眼镜头中心，边慢走边自然分享眼前见闻（每段 10~15 秒）",
+        "说完顺手把镜头平稳翻转 180° 拍 5 秒你眼前的风景，衔接极自然！"
+      ],
+      "gear": [
+        "迷你三脚架/自拍杆（必备）",
+        "无线领夹麦（嘈杂景区进阶可选）"
+      ],
+      "postTip": "开启语音控制后喊一句“开始录像”，单人旅拍不用手忙脚乱按按钮。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/solo-walking-vlog.jpg",
+      "alt": "单人旅行手持自拍 Vlog 构图参考",
+      "searchQuery": "traveler selfie vlog smiling city background",
+      "fallbackQuery": "tourist selfie smiling travel street"
+    }
+  },
+  {
+    "id": "group-selfie-photo",
+    "title": "双人/多人旅游合影自拍",
+    "subtitle": "广角全员入镜不胖脸，比耶手势自动倒计时拍",
+    "mediaType": "photo",
+    "category": "人像Vlog",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "合影",
+      "合照",
+      "双人自拍",
+      "情侣拍照",
+      "全家福",
+      "手势拍照",
+      "多人拍照",
+      "打卡合照"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "12MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "自然广角",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "+0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或清新滤镜）",
+      "sharpness": "低",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "顶部下滑开启【手势控制】（伸手掌/比耶自动倒计时拍照）"
+    },
+    "paramReasons": [
+      "【自然广角】是多人合照黄金视角：既能轻松装下 4~6 个人和身后地标，又比运动广角明显减轻边角拉伸发胖",
+      "开启【手势控制】后把相机放三脚架或举高自拍杆，对着镜头比耶/摊手自动 3 秒倒计时，无需跑回去按快门",
+      "EV +0.3 + 低锐度让全员肤色亮白细腻"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "翻转屏幕",
+        "action": "上翻 180° 触摸屏让所有人确认站位"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 12MP（速度快易连拍）或 48MP（光线极好时）"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【自然广角】避免边上人变形"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "打开【手势控制】；右侧左滑开【人脸优先测光】、EV +0.3"
+      }
+    ],
+    "pitfalls": [
+      "最容易翻车：站在最左右两侧的小伙伴被广角边缘拉变形！记得大家往中间靠拢，人物整体占画面中间 70% 区域",
+      "举自拍杆拿相机的人千万别紧贴镜头，否则他的脸会比后面的人大两倍，手臂尽量伸直或改用三脚架放远拍"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "人物居中微聚合 + 顶部留足建筑景深",
+      "tips": [
+        "所有人头顶保持高低错落，尽量聚在画面中下部 70% 安全区内，把左右两角留给风景",
+        "自拍杆举高到比最高的人头顶高出 20cm 向下微俯拍，每个人都能显脸小且不挡彼此"
+      ],
+      "positionType": "selfie_arm",
+      "positionDesc": "自拍杆伸出约 80cm 举高微俯，或架在 1.5 米外三脚架上用比耶手势触发",
+      "movementSteps": [
+        "确认大家都能在翻转屏看到完整身形且没被边缘拉伸",
+        "举起手掌或比耶触发【手势控制】，听倒计时滴声时全员看镜头镜头中心",
+        "顺手连拍 2~3 张不同表情，避免有人刚好眨眼"
+      ],
+      "gear": [
+        "隐形自拍杆",
+        "迷你三脚架"
+      ],
+      "postTip": "开启【语音控制】喊“拍张照”在远距离比手势更方便！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/group-selfie-photo.jpg",
+      "alt": "朋友双人多人旅游自拍合影参考构图",
+      "searchQuery": "happy friends couple travel selfie mountain beach",
+      "fallbackQuery": "friends selfie smiling vacation"
+    }
+  },
+  {
+    "id": "backlight-portrait-fix",
+    "title": "大逆光人像不黑脸",
+    "subtitle": "背对烈日/海面发丝发光，脸部依然白净清晰",
+    "mediaType": "video",
+    "category": "人像Vlog",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "逆光",
+      "脸黑",
+      "背光",
+      "逆光拍人",
+      "太阳在后面",
+      "脸太黑",
+      "发丝光",
+      "人像黑脸"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "+0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "半身特写可双击 2x 清晰变焦",
+      "extraSwitch": "三大救命组合：4K30 Active HDR + 人脸优先测光 + EV +0.3"
+    },
+    "paramReasons": [
+      "一代 Ace Pro 必须选 4K 30fps（不要选 60fps！）才会自动触发 Active HDR，这是逆光同时救回人脸与蓝天的核心",
+      "开启【人脸优先测光】告诉相机别管后面太阳多亮，先按人脸亮度测光！",
+      "再补 +0.3 EV 并把锐度降到【低】，肤色通透柔和，头发边缘还能冒出金色发光轮廓"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】（拍照逆光请选【HDR 拍照】）"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "务必选 4K / 30fps（触发 Active HDR），防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "开启【人脸优先测光】，EV 调至 +0.3，锐度【低】"
+      },
+      {
+        "gesture": "hardware",
+        "label": "擦净镜头",
+        "action": "彻底擦掉镜头油污，否则逆光整屏发白起雾"
+      }
+    ],
+    "pitfalls": [
+      "逆光最怕太阳直接大摇大摆照进镜头中心产生灰蒙蒙光斑！请让人物的头部或肩膀稍微遮住一部分太阳，或把太阳放在画面侧上方边缘",
+      "切记检查帧率是 30fps 而不是 60fps，一代 Ace Pro 切 60fps 会立刻失去 Active HDR 护体！"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "侧逆光 45° 发丝镶金边 + 遮阳避眩光",
+      "tips": [
+        "让太阳位于人物斜后方 45°（侧逆光），既能打出绝美金色发丝轮廓光，又能避开镜头正面吃光发灰",
+        "人物靠近镜头站到三分线上，面朝地面浅色沙滩或浅色墙面可利用天然地面反光给脸部补光！"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "与人物胸肩齐平，稍微侧身避开太阳直射镜头中心",
+      "movementSteps": [
+        "让人物站在斜逆光下，微调你的站位直到镜头画面不再灰白起雾",
+        "观察屏幕确认人脸亮度自然、背后天空不过度死白",
+        "采用缓慢半圆弧形环绕人物移动 5 秒，发丝流光感直接拉满！"
+      ],
+      "gear": [
+        "擦镜布（逆光必备）",
+        "迷你手柄"
+      ],
+      "postTip": "如果强逆光下人脸还是略暗，拍摄时尽量让人物离镜头在 1.5 米以内，人脸测光识别最稳。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/backlight-portrait-fix.jpg",
+      "alt": "逆光金色发丝人像微笑构图参考",
+      "searchQuery": "backlit portrait sunlight golden hair woman smiling",
+      "fallbackQuery": "sunset portrait golden light person"
+    }
+  },
+  {
+    "id": "night-market-vlog",
+    "title": "夜市烟火气逛吃人像",
+    "subtitle": "摊位暖光美食诱人，人物脸亮不噪点满天飞",
+    "mediaType": "video",
+    "category": "人像Vlog",
+    "lighting": "夜晚灯光",
+    "difficulty": "入门",
+    "aliases": [
+      "夜市",
+      "小吃街",
+      "逛吃",
+      "路边摊",
+      "大排档",
+      "烧烤摊",
+      "晚上逛街",
+      "烟火气"
+    ],
+    "quickParams": {
+      "mode": "纯净夜景 (PureVideo)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "手动 4600K（暖而不黄）或 自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "指向性收音",
+      "exposurePreset": "防闪烁",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "拍铁板/摊主翻炒瞬间双击 2x 清晰变焦！",
+      "extraSwitch": "180° 翻转屏随时切拍自己和美食"
+    },
+    "paramReasons": [
+      "夜市灯光杂乱且暗处极黑，【纯净夜景】4K30 +【人脸优先测光】保证吃播人像和摊位热气都干净明亮",
+      "夜市满街廉价 LED 灯条，曝光预设必须选【防闪烁】防滚屏黑纹",
+      "指向性收音在嘈杂人群中更聚焦你和面前滋滋响的美食声音"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【纯净夜景 (PureVideo)】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "开【人脸优先测光】，曝光预设【防闪烁】，锐度【低】"
+      },
+      {
+        "gesture": "double_tap",
+        "label": "拍食物特写时",
+        "action": "双击屏幕开启 2x 清晰变焦拉近热气腾腾的锅气"
+      }
+    ],
+    "pitfalls": [
+      "夜市人多拥挤不要剧烈甩动相机，每次转头拍不同摊位时停顿半秒再缓慢平移",
+      "别背对着摊位大白灯泡拍自己，面向摊位暖光灯让灯光当天然美颜补光灯，脸瞬间亮白！"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "借摊位暖灯给脸补光 + 2x 锅气特写穿插",
+      "tips": [
+        "吃小吃自拍时站到亮灯的摊位斜前方，借摊位顶灯照亮脸庞和手中食物，背后留给虚化模糊的灯海人群",
+        "一定要拍 3 秒“双击 2x 镜头凑近铁板翻炒、撒辣椒面、冒热气”的动态特写，整条片子瞬间香出屏幕"
+      ],
+      "positionType": "selfie_arm",
+      "positionDesc": "短手柄手持胸前，自拍时面对摊位灯光，拍美食时靠近并开启 2x 清晰变焦",
+      "movementSteps": [
+        "入口处先拍 4 秒灯笼灯牌满满的夜市全景交代地点",
+        "凑近美食摊位双击 2x 清晰变焦拍 4 秒老板制作美食与升腾热气",
+        "面向摊位暖灯上翻屏幕，举起手中美食与自己同框试吃分享口感"
+      ],
+      "gear": [
+        "迷你三脚架手柄",
+        "纸巾/擦镜布（防油烟）"
+      ],
+      "postTip": "夜市视频多留 1~2 秒铁板滋滋声、叫卖声原音，剪辑节奏超级鲜活！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/night-market-vlog.jpg",
+      "alt": "热闹夜市灯笼与小吃摊烟火气参考构图",
+      "searchQuery": "asian night market street food stalls lights crowd",
+      "fallbackQuery": "night market street food lanterns"
+    }
+  },
+  {
+    "id": "beach-portrait-photo",
+    "title": "海边沙滩阳光人像写真",
+    "subtitle": "肤色清透显高大长腿，碧海蓝天夏日胶片感",
+    "mediaType": "photo",
+    "category": "人像Vlog",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "海边人像",
+      "沙滩拍照",
+      "海边拍照",
+      "三亚拍照",
+      "海岛写真",
+      "拍大长腿",
+      "海边写真"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "48MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "自然广角",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "+0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "清新（或无）",
+      "sharpness": "低",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "拍半身特写可切 12MP 用 2x",
+      "extraSwitch": "开启九宫格网格线对齐海平线"
+    },
+    "paramReasons": [
+      "沙滩和大海反射光极强，开启【人脸优先测光】+ EV +0.3 保证人物皮肤白皙明亮不发黑",
+      "【自然广角】略带一点点修长透视感，贴低机位拍全身照秒出大长腿，又不会像超广角把人拉变型",
+      "锐度调【低】让皮肤和海浪过渡柔美清新"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】（抓拍奔跑/扬发改切【连拍】）"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 48MP（4:3，方便后期裁竖图）"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【自然广角】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "开【人脸优先测光】，EV +0.3，锐度【低】"
+      }
+    ],
+    "pitfalls": [
+      "海边拍人最忌讳把海平线正好“切在人物脖子或头顶”！请蹲低让海平线落在人物腰部以下，头顶完全衬托在干净蓝天里",
+      "大中午 12 点太阳在头顶会把眼窝拍成熊猫黑眼圈，最佳海边人像时间是上午 9~10 点或下午 4~6 点"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "脚贴底边 + 头顶留天 40% 的显高大长腿法",
+      "tips": [
+        "记牢显高神诀：脚尖靠近画面最底边（留一点点沙滩），头顶上方留出 40% 蓝天白云，腰部以下全在低机位拉伸区，160 秒变 175！",
+        "不要呆站剪刀手，让人物踩浪小跑、提着草帽回头看、或侧坐沙滩看海，连拍抓最松弛瞬间"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "摄影师蹲低至膝盖或腰部高度微微仰拍，利用自然广角纵向拉长腿部线条",
+      "movementSteps": [
+        "观察太阳方向，采用 45° 侧顺光打亮面部（人物不刺眼睁不开眼）",
+        "蹲低对齐海平面水平线，让人物脚部靠近底部、头部避开海平线切割",
+        "人物自然走动回头瞬间连按 3 次快门，成片松弛感十足"
+      ],
+      "gear": [
+        "草帽/墨镜道具",
+        "防沙防水袋"
+      ],
+      "postTip": "4:3 横图或竖拿机身拍的 3:4 竖图最适合发小红书和朋友圈九宫格！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/beach-portrait-photo.jpg",
+      "alt": "海边沙滩晴天阳光人像大长腿构图参考",
+      "searchQuery": "woman beach summer sunlight ocean hat vacation",
+      "fallbackQuery": "beach vacation sunny portrait sea"
+    }
+  },
+  {
+    "id": "cafe-window-portrait",
+    "title": "咖啡馆窗边氛围感人像",
+    "subtitle": "2x 清晰变焦 + 侧逆窗光，拍出文艺电影感",
+    "mediaType": "video",
+    "category": "人像Vlog",
+    "lighting": "室内暗光",
+    "difficulty": "入门",
+    "aliases": [
+      "咖啡馆",
+      "咖啡店",
+      "下午茶",
+      "室内人像",
+      "文艺拍照",
+      "探店人像",
+      "窗边",
+      "甜品店"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "低"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "自动（想要暖木质复古感可设 5200K）",
+      "colorProfile": "标准",
+      "filter": "胶片 / 复古 / 徕卡自然（按店面风格）",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "防闪烁",
+      "activeHdr": true,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "强烈推荐：双击屏幕开 2x 清晰变焦！",
+      "extraSwitch": "关闭相机按键提示音，安静不扰邻桌"
+    },
+    "paramReasons": [
+      "咖啡馆空间紧凑且有窗外强光与室内暗影，4K 30fps Active HDR +【人脸优先测光】让窗外街景不过曝、室内人脸明暗柔和",
+      "【去畸变 + 2x 清晰变焦】把 16mm 超广角变成类似 32mm 的人文焦段，彻底告别广角畸变，自带微单叙事感",
+      "室内暖光射灯多，必开【防闪烁】防条纹"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖【低】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变】，随后双击屏幕开启【2x 清晰变焦】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "开【人脸优先测光】，曝光预设【防闪烁】，锐度【低】"
+      }
+    ],
+    "pitfalls": [
+      "千万别坐到店里最暗的头顶射灯正下方（会在眼眶和鼻梁下投出难看阴影），一定要抢【靠窗位置】利用柔和窗光！",
+      "室内拍摄动作要轻缓，不要大幅度晃动镜头"
+    ],
+    "framing": {
+      "overlayDefault": "frame",
+      "compositionTitle": "窗边 90° 侧光立体感 + 桌面咖啡杯前景",
+      "tips": [
+        "让人物侧身坐在大落地窗边，自然窗光从侧方打亮半边脸，另一半自带温柔阴影极显瘦",
+        "把相机贴近桌面，用前景的一杯拿铁、鲜花或绿植做边角虚化遮挡，电影镜头语言立刻拉满"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "坐姿与桌面齐平，将手肘支在桌面上当稳定器，2x 变焦取半身中近景",
+      "movementSteps": [
+        "把相机轻放桌面或手肘撑桌，用咖啡杯/蛋糕做近景锚点",
+        "人物自然端起咖啡浅啜、翻书或转头看向窗外，切忌死盯镜头",
+        "缓慢向侧面平移 10cm 或缓缓微推 5 秒，质感宛如文艺片预告"
+      ],
+      "gear": [
+        "迷你桌面脚架"
+      ],
+      "postTip": "可补拍一条 3 秒“2x 变焦拍阳光穿过冰美式气泡/拉花”的特写做无缝切镜。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/cafe-window-portrait.jpg",
+      "alt": "咖啡馆窗边自然光喝咖啡人像构图参考",
+      "searchQuery": "woman sitting cafe window coffee natural light cozy",
+      "fallbackQuery": "coffee shop window sunlight aesthetic"
+    }
+  },
+  {
+    "id": "travel-back-view-walk",
+    "title": "旅游背影漫步氛围感镜头",
+    "subtitle": "4K 60帧后期半速慢放，电影主角走进风景里",
+    "mediaType": "video",
+    "category": "人像Vlog",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "背影",
+      "跟拍",
+      "氛围感",
+      "慢放",
+      "走路背影",
+      "帮对象拍",
+      "男友视角",
+      "女友视角"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无（或胶片滤镜）",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "后期在剪辑软件放慢至 0.5x（50%速度），丝滑如电影！"
+    },
+    "paramReasons": [
+      "选 4K 60fps 专门用于后期 0.5 倍慢放！平常走路的发丝飘动、衣角摆动、突然回头微笑，一慢放氛围感瞬间封神",
+      "因为主角不直面镜头（或偶尔回眸），EV -0.3 可把大片远景天空和风光拍得极富电影层次",
+      "标准防抖配合低机位跟拍，脚步丝滑像上了电动稳定器"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 4K / 60fps（专供后期 0.5x 慢放）、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，锐度【低】，色彩【标准】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【广角】同时囊括背影与两侧恢弘景致"
+      }
+    ],
+    "pitfalls": [
+      "跟拍时跟得太远人物缩成小黑点就没感觉了，保持在人物身后 1.5~2 米匀速同步走最舒服",
+      "注意一代 Ace Pro 选 4K 60fps 时没有 Active HDR，如果正对极强太阳大逆光建议改用 4K 30fps"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "居中背影引导视觉 + 惊喜回眸瞬间",
+      "tips": [
+        "将人物背影稳稳锁定在画面正中央，两侧道路、海滩、古巷或树林自然向人物聚拢，代入感极强",
+        "走到第 4 秒时喊一声名字，人物自然回头一笑并继续往前走，剪辑时在回头那半秒做 0.5x 慢动作绝杀！"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "相机放低至腰部高度向前跟拍，能拍出身材修长感与前方开阔风景",
+      "movementSteps": [
+        "保持在同伴身后 1.5~2 米处，手握短自拍杆放低至腰际",
+        "双膝微曲轻步匀速跟随向前走 5 秒，让背影始终稳在屏幕中央",
+        "第 5 秒轻喊一声触发自然回眸一笑，继续稳跟 2 秒再停机"
+      ],
+      "gear": [
+        "短手柄/迷你三脚架"
+      ],
+      "postTip": "导进影石 App 或剪映，把整段速度调成 0.5x 再配一首温柔治愈 BGM，点赞率超高！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/travel-back-view-walk.jpg",
+      "alt": "旅行者背影漫步迈向绝美风景参考构图",
+      "searchQuery": "traveler back view walking scenic path mountain beach",
+      "fallbackQuery": "person walking away scenic road nature"
+    }
+  },
+  {
+    "id": "vertical-social-reels",
+    "title": "抖音/小红书竖屏大片一机两用",
+    "subtitle": "自由比例 4:3 先拍后裁，横屏竖屏全都要！",
+    "mediaType": "video",
+    "category": "人像Vlog",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "竖屏",
+      "抖音",
+      "小红书",
+      "朋友圈视频",
+      "自由比例",
+      "freeframe",
+      "先拍后构图",
+      "9:16",
+      "发短视频"
+    ],
+    "quickParams": {
+      "mode": "自由比例录像 (FreeFrame)",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "4:3",
+      "fov": "默认（后期自由调整）",
+      "stabilization": "后期自由调整 (FreeFrame)"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "不适用（后期直接调 FOV）",
+      "extraSwitch": "导进影石 App 一键切 9:16 竖屏 / 16:9 横屏 + 360° 水平矫正"
+    },
+    "paramReasons": [
+      "这是 Ace Pro 最省心的黑科技！不用买竖拍转接框，横着正常拿就能录下完整 4:3 超大画面",
+      "回家导进手机影石 App，同一条视频既能导 9:16 满屏发抖音/小红书，又能导 16:9 发 B站/留电脑纪念",
+      "支持后期免费开启【360° 水平矫正】并自由重选去畸变/自然广角/运动广角，容错率高达 100%"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【自由比例录像 (FreeFrame)】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps（或省空间选 4K 30fps），画幅自动锁定 4:3"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，锐度【低】，拍人开【人脸优先测光】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【降风噪】，开启【网格线】助你把主角放中央"
+      }
+    ],
+    "pitfalls": [
+      "用自由比例拍摄时，相机屏幕看着是偏方的 4:3 画面，因为后期会左右裁掉一点变 9:16 竖屏，所以务必把【人或核心建筑留在屏幕中央 60% 区域】，千万别放最左最右边缘！",
+      "自由比例视频文件需经过影石 App 或 Insta360 Studio 导出才会应用防抖和比例裁切，直接从内存卡拷贝原文件是没有防抖的"
+    ],
+    "framing": {
+      "overlayDefault": "vertical_safe",
+      "compositionTitle": "9:16 中央竖屏安全框构图（拍一次兼顾双端）",
+      "tips": [
+        "点击上方辅助线切换【9:16 竖屏框】感受一下：拍摄时只要确保主角和主体风景稳稳落在这个中央竖框内，后期怎么裁都不会切掉人物",
+        "别站得离地标太近，多留一圈边缘余量给后期防抖和裁切"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "常规横持相机即可（无需竖拍支架），略微退后半步留足四周裁切余量",
+      "movementSteps": [
+        "心理默记屏幕中间那块 9:16 竖屏安全区，把主角稳稳罩在正中",
+        "无需担心轻微歪斜，平稳推进或跟拍 6~10 秒",
+        "连上影石 App 一键选 9:16 比例 + 打开 FlowState 防抖和水平矫正导出！"
+      ],
+      "gear": [
+        "迷你手柄/自拍杆"
+      ],
+      "postTip": "自由比例模式文件稍大，建议配 128G 以上内存卡；不想每次都过影石 App 导出时，还是直接横拍普通录像更省事。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/vertical-social-reels.jpg",
+      "alt": "自由比例录像中央 9:16 竖屏安全框构图参考",
+      "searchQuery": "scenic travel street tower centered composition",
+      "fallbackQuery": "iconic landmark centered travel view"
+    }
+  },
+  {
+    "id": "beach-waves-play-video",
+    "title": "海边沙滩戏水与踏浪",
+    "subtitle": "4K 60帧飞溅浪花超清，裸机防水尽情玩水",
+    "mediaType": "video",
+    "category": "玩水冰雪",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "海边",
+      "沙滩",
+      "踏浪",
+      "浪花",
+      "玩水",
+      "海浪",
+      "三亚海边",
+      "踩水",
+      "海岛"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "抖动模糊改善",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "下水前 100% 确认电池盖与 USB 盖锁紧（不露橙色）！"
+    },
+    "paramReasons": [
+      "海浪拍岸和溅起水花速度极快，4K 60fps 既流畅又能后期 0.5x 慢放看清每一滴晶莹水珠",
+      "Ace Pro 裸机支持 10 米防水，可直接贴着浪花低角度拍摄，完全不用怕进水",
+      "高防抖 + 降风噪完美应对海边大风和奔跑晃动"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "防水安全锁检查",
+        "action": "按紧电池盖和充电盖，确认橙色警示条完全隐藏！套上腕带"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，色彩【鲜艳】，开【人脸优先测光】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频必选【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "海水有强腐蚀性！海边玩水结束后，【在确认两处盖子紧闭的前提下】立刻用淡水冲洗机身缝隙和镜头并擦干，千万别带着海水直接开盖充电",
+      "镜头沾上大水滴会拍出一块模糊圆斑，可以舔一下/沾满海水再快速甩干（水膜效应）或用干净布吸干"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "贴近浪花极低机位 + 半入水跃出转场",
+      "tips": [
+        "把自拍杆倒拿，让相机离湿沙滩和白浪只有 15cm，海浪直接向镜头涌来的压迫感超酷",
+        "玩转影石最经典转场：把镜头伸进清澈海水里 1 秒，再猛地提拉出水面拍蓝天海岛，无缝衔接惊艳全场！"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "短浮力棒或腕带防丢，低角度贴近水线迎着白浪或跟拍踩水奔跑",
+      "movementSteps": [
+        "系好手腕防丢绳（海浪拍打极易把相机冲进深水找不回！）",
+        "压低镜头贴近浅滩泡沫浪花，等待浪潮涌向人物脚踝时跟拍",
+        "可尝试把镜头轻浸清水中 2 秒再顺畅向上拉出水面定格人物笑容"
+      ],
+      "gear": [
+        "浮力手持棒（落水自动浮起！）",
+        "防丢腕带",
+        "淡水冲洗瓶"
+      ],
+      "postTip": "浅水戏水不需要开水下模式（开了拍空气里的沙滩会偏色），只有完全潜入水中拍水下才开。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/beach-waves-play-video.jpg",
+      "alt": "海边沙滩白浪飞溅戏水参考构图",
+      "searchQuery": "tropical beach turquoise ocean waves splash sunny",
+      "fallbackQuery": "ocean waves sandy beach sunlight"
+    }
+  },
+  {
+    "id": "snorkeling-underwater-video",
+    "title": "海岛浮潜拍珊瑚与热带鱼",
+    "subtitle": "开启水下模式防畸变，后期还原通透玻璃海",
+    "mediaType": "video",
+    "category": "玩水冰雪",
+    "lighting": "晴天强光",
+    "difficulty": "进阶",
+    "aliases": [
+      "浮潜",
+      "水下",
+      "海里拍鱼",
+      "珊瑚",
+      "水底",
+      "游泳池",
+      "海底",
+      "海龟",
+      "潜水"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": true,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "顶部下滑打开【水下模式】+ 开启【锁屏】防止水流误触屏幕！"
+    },
+    "paramReasons": [
+      "入水后一定要开启【水下模式】纠正水折射导致的视角缩小与边缘畸变",
+      "水下身体和鱼群都在不停游动，4K 60fps + 高防抖让水下画面丝滑如探索频道纪录片，还能 0.5x 慢放看小鱼",
+      "必须打开【锁屏】防误触（水压会疯狂乱点触摸屏），全程改用顶部物理快门键开关录制！"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "下水安全准备",
+        "action": "双盖锁紧无橙色；套上浮力棒（裸机限 10 米内浅浮潜，深潜必戴潜水壳）"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3（防白沙和鱼鳞反光过曝）"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "打开【水下模式】！入水前顺手点击【锁屏】防误触"
+      }
+    ],
+    "pitfalls": [
+      "水下触摸屏基本失灵或被水流乱点！一定要提前调好参数、锁死屏幕，下水后只按顶部实体录制键",
+      "千万别忘记上岸后关掉【水下模式】，否则上岸拍地面画面畸变矫正会发怪",
+      "尽量不要用双脚扑腾搅起海底泥沙，也严禁踩踏珊瑚！"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "水平平拍甚至微仰拍（切忌一直垂直往下拍海底）",
+      "tips": [
+        "新手水下最大误区是浮在水面垂直向下拍海底，拍出来又平又暗！请把相机伸低与珊瑚/鱼群齐平甚至微微仰拍，把透光的海面波纹也收进来，绝美！",
+        "顺着太阳照射方向游动拍摄，阳光打在珊瑚和鱼群身上色彩才会鲜艳"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "手持浮力棒伸向水下与珊瑚齐平，贴近主体 50~80cm 距离减少浑浊水层",
+      "movementSteps": [
+        "在水面提前调好参数并锁屏，按顶部实体键开始录像再潜下观察",
+        "双手稳持浮力棒，与热带鱼/珊瑚平齐缓慢平行游过（不要乱晃手腕）",
+        "遇到海龟或鱼群时放慢漂浮，微仰把透进海水的丁达尔阳光柱一起拍进去"
+      ],
+      "gear": [
+        "浮力手持棒（必带防沉海！）",
+        "官方防水壳（超过 5~10 米必带）",
+        "防雾片"
+      ],
+      "postTip": "★ 核心秘籍：上岸连接手机影石 App，一键开启【AquaVision】水下色彩还原，发绿发蓝的水底瞬间变身艳丽马尔代夫！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/snorkeling-underwater-video.jpg",
+      "alt": "海岛浮潜清澈海水珊瑚与热带鱼参考构图",
+      "searchQuery": "snorkeling coral reef tropical fish underwater sunlight",
+      "fallbackQuery": "underwater coral reef fish blue ocean"
+    }
+  },
+  {
+    "id": "deep-diving-case-video",
+    "title": "深潜水下探索（配潜水壳）",
+    "subtitle": "60米安全防护，水下透光与沉船峭壁大片",
+    "mediaType": "video",
+    "category": "玩水冰雪",
+    "lighting": "室内暗光",
+    "difficulty": "进阶",
+    "aliases": [
+      "深潜",
+      "水肺潜水",
+      "潜水壳",
+      "自由潜",
+      "海底沉船",
+      "水下摄影",
+      "深海"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "平直 / I-Log",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "无声/不适用",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": true,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "必须装入官方 60m 潜水壳 + 放入防雾插片！"
+    },
+    "paramReasons": [
+      "一代 Ace Pro 裸机极限 10 米，水肺深潜/自由潜（10~60m）必须装配官方潜水壳确保绝对安全且水下光学平面成像更清晰",
+      "10 米以下光线衰减明显，选【平直 / I-Log】保留最大色彩宽容度，后期配合 AquaVision 还原红黄色更自然（懒得调色选【标准】即可）",
+      "开启水下模式 + 4K 60fps 兼顾丝滑游动和慢放细节"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "装入潜水壳",
+        "action": "清理壳内橡胶圈沙粒，塞入 2 片防雾片，锁死潜水壳卡扣，下水前先浅水试漏"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "装壳前切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖【高】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "色彩选【标准】（直出省心）或【平直 / I-Log】（进阶调色），ISO 上限 1600"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "开启【水下模式】；装壳后全程使用顶部与侧面物理按键操作"
+      }
+    ],
+    "pitfalls": [
+      "潜水壳内部温差极易起雾把整潜视频毁掉！装壳前务必在干燥空调房装机并放入全新防雾片",
+      "深水超过 15 米后红光几乎完全被吸收，有条件建议挂一支水下补光手电，或者贴近主体在 1 米内拍摄"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "潜伴剪影仰拍海面光柱 + 贴近礁壁巡航",
+      "tips": [
+        "拍潜伴时从斜下方仰拍，让潜伴悬停在上方透光的蔚蓝海面光柱前，构图极具史诗电影感",
+        "呼吸器呼出气泡时稍微将相机伸向身体前侧方，避免大片气泡冲过镜头遮挡画面"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "装在双手托架或浮力臂上，保持中性浮力稳定缓慢滑行，切忌手腕乱抖",
+      "movementSteps": [
+        "调整好中性浮力，呼气平稳后轻按潜水壳顶部快门键",
+        "沿着珊瑚墙或潜伴身侧匀速慢移 8~10 秒，镜头朝向与潜伴眼神同向",
+        "遇到海面光束时放低机身向上 45° 仰拍上升气泡与阳光"
+      ],
+      "gear": [
+        "官方 60m 潜水壳（必须）",
+        "防雾插片（必须）",
+        "水下手绳/弹簧失手绳",
+        "水下摄影灯（可选）"
+      ],
+      "postTip": "潜水完立刻把潜水壳泡在淡水中按压几次按键冲掉盐结晶；视频导入影石 App 开启 AquaVision 还原色彩。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/deep-diving-case-video.jpg",
+      "alt": "水肺深潜海底光柱与潜水员剪影参考构图",
+      "searchQuery": "scuba diver underwater deep blue ocean sunbeams",
+      "fallbackQuery": "scuba diving blue ocean coral"
+    }
+  },
+  {
+    "id": "surfing-paddleboard-video",
+    "title": "冲浪/桨板/皮划艇水上运动",
+    "subtitle": "大广角乘风破浪，防抖锁死水平面超酷炫",
+    "mediaType": "video",
+    "category": "玩水冰雪",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "冲浪",
+      "桨板",
+      "sup",
+      "皮划艇",
+      "漂流",
+      "摩托艇",
+      "帆船",
+      "水上运动",
+      "划船"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "运动广角 (ActionView)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "抖动模糊改善",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "建议开启【45°水平矫正】防船板倾斜歪画面；锁死双防水盖！"
+    },
+    "paramReasons": [
+      "【运动广角 (ActionView)】视野极宽，装在桨板板头或咬嘴支架上能同时拍到整个人体动作和扑面浪花",
+      "4K 60fps + 高防抖 +【抖动模糊改善】在剧烈颠簸的浪尖和漂流激流中也能保持画面锐利稳如泰山",
+      "强水面反光下 EV -0.3 + 色彩鲜艳让大海呈现果冻玻璃蓝"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "安全防落水",
+        "action": "确认双防水盖闭合；装在板头底座时必须加系浮力海绵或防丢安全绳"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【运动广角 (ActionView)】或【45°水平矫正】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，曝光预设【抖动模糊改善】，顶滑音频选【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "桨板和冲浪板剧烈落水时，如果只靠粘胶底座不系安全绳，相机一掉进深水就再也捞不回来了！必须配浮力壳或安全绳",
+      "漂流或大浪时别忘舔/沾水处理镜头防挂水珠，否则录了一整程满屏大水泡"
+    ],
+    "framing": {
+      "overlayDefault": "diagonal",
+      "compositionTitle": "板头朝向自己第三人称 + 船桨破水动感斜线",
+      "tips": [
+        "将相机固定在桨板/皮划艇最前端朝向自己，你划桨破浪的全身英姿和身后碧海蓝天一起入画，帅到爆！",
+        "冲浪可使用咬嘴支架拍第一视角，站起来那一刻的冲刺感无可替代"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "固定于桨板船头朝人低位仰拍，或佩戴咬嘴/胸带拍破浪第一视角",
+      "movementSteps": [
+        "上板前固定好机位并在岸边试拍 2 秒确认视角能完整看到全身和船头",
+        "下水后按顶部实体录制键（可开启语音控制喊“开始录像”解放双手）",
+        "划行中保持船桨切入水面靠近镜头一侧，水花掠过画面张力十足"
+      ],
+      "gear": [
+        "浮力棒/橙色漂浮保护壳",
+        "粘胶冲浪底座+安全绳",
+        "防水擦镜布"
+      ],
+      "postTip": "落水瞬间和起乘冲浪的 2 秒可以剪成 0.5x 慢动作，冲击力瞬间翻倍！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/surfing-paddleboard-video.jpg",
+      "alt": "海面冲浪与桨板水上运动大广角参考构图",
+      "searchQuery": "surfing paddleboard ocean wave action sunny",
+      "fallbackQuery": "paddleboarding turquoise sea sunny"
+    }
+  },
+  {
+    "id": "skiing-snowboard-pov",
+    "title": "滑雪单板/双板第一视角",
+    "subtitle": "速度感拉满不发灰，低温稳录粉雪飞扬",
+    "mediaType": "video",
+    "category": "玩水冰雪",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "滑雪",
+      "单板",
+      "双板",
+      "雪场",
+      "崇礼",
+      "新疆滑雪",
+      "北海道滑雪",
+      "滑冰",
+      "粉雪"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "运动广角 (ActionView)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "+0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "抖动模糊改善",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "雪场零下低温：不滑时塞进内衣兜保温！语音控制戴手套直接喊拍"
+    },
+    "paramReasons": [
+      "雪地大面积白反光必须加【EV +0.3】才不会把白雪拍成脏灰色",
+      "4K 60fps +【运动广角 (ActionView)】+ 高防抖 +【抖动模糊改善】赋予滑行极限速度张力，压弯搓雪慢放超燃",
+      "高速滑行呼啸风声极大，必开【降风噪】"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】（想要滑行自拍横竖通吃可切【自由比例 4K60】）"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【运动广角 (ActionView)】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 +0.3，曝光预设选【抖动模糊改善】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频选【降风噪】，开启【语音控制】免摘手套操作"
+      }
+    ],
+    "pitfalls": [
+      "零下 15~25°C 严寒下，哪怕是耐寒电池挂在头盔外面吹半小时也会掉电极快！坐缆车或休息时把相机摘下来塞进贴身保暖兜",
+      "头盔第一视角如果角度压得太低，全程只能看见自己的雪板尖看不到远山，安装时把镜头比平视略微抬高 10°！"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "头盔/胸带速度第一视角 + 压低杆跟拍雪伴扬雪",
+      "tips": [
+        "帮朋友跟拍最帅机位：手持自拍杆贴近雪面低角度跟在朋友斜后方 2 米，朋友换刃刻滑时喷起漫天雪雾扑向镜头，直接炸裂朋友圈！",
+        "第一视角装胸带比头盔更有贴地速度感，同时能把雪杖或雪板前端收入下边缘增加代入感"
+      ],
+      "positionType": "chest_pov",
+      "positionDesc": "胸带/头盔第一视角（镜头微抬看远山），或手持隐形自拍杆贴雪面低角度跟拍",
+      "movementSteps": [
+        "出发前在雪道顶开机预检角度，确保雪道前方与远方山脉尽收眼底",
+        "按一下物理快门（开启熄屏快拍一键直录更省电）",
+        "滑行刻滑甩雪瞬间保持镜头朝向雪板或同伴，结束滑行及时关机回暖"
+      ],
+      "gear": [
+        "头盔/胸带支架",
+        "隐形自拍杆+防丢绳",
+        "贴身暖宝宝+备用电池"
+      ],
+      "postTip": "刻滑扬起大片粉雪的那 1.5 秒剪成 0.5x 慢动作再踩鼓点音乐，堪比红牛官方大片！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/skiing-snowboard-pov.jpg",
+      "alt": "滑雪单双板阳光雪道粉雪飞扬参考构图",
+      "searchQuery": "skiing snowboarding powder snow mountain sunny slope",
+      "fallbackQuery": "skiing mountain snow sunny winter"
+    }
+  },
+  {
+    "id": "cycling-motorcycle-pov",
+    "title": "骑行/电瓶车/摩旅第一视角",
+    "subtitle": "风噪过滤干净，手把公路速度感拉满不糊屏",
+    "mediaType": "video",
+    "category": "户外运动",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "骑行",
+      "自行车",
+      "摩托车",
+      "摩旅",
+      "电瓶车",
+      "大理环海骑行",
+      "电动车",
+      "第一视角",
+      "pov"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "运动广角 (ActionView)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "抖动模糊改善",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "必开【抖动模糊改善】+【降风噪】；若骑车进出隧道/天黑请改切 4K30"
+    },
+    "paramReasons": [
+      "【运动广角 (ActionView)】把车把、双手和延伸公路全部纳入画面，自带沉浸式电影加速感",
+      "公路碎石颠簸加上高速风压，必须用【4K 60fps + 高防抖 + 抖动模糊改善】才能稳如滑轨且画面边缘不发虚",
+      "【降风噪】强力过滤 30km/h 以上的呼啸风声"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "固定支架",
+        "action": "优先装在胸带/头盔下巴或挂脖支架（比直接硬装车把减震好得多！）"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【运动广角 (ActionView)】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "曝光预设选【抖动模糊改善】，EV -0.3；顶滑音频切【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "千万别把相机装得太低只拍到地面柏油路！跨上车摆出骑行俯身姿势后再用翻转屏或手机确认镜头水平看向前方远景",
+      "夜晚骑行绝对不要开【抖动模糊改善】和 4K60，否则画面黑糊糊一片，夜骑请切【纯净夜景 4K30】"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "下方 1/5 露车把仪表 + 前方弯道视觉牵引",
+      "tips": [
+        "最经典的骑行第一视角构图：屏幕最下方露出车把和双手（约占 15~20%），上面 80% 留给沿途海岸线、林荫道和蓝天",
+        "环洱海或沿海公路骑行时，也可以用大力夹装车尾朝后拍自己和朋友追风的画面"
+      ],
+      "positionType": "chest_pov",
+      "positionDesc": "挂脖/胸带或头盔下巴机位（人体本身是最好的减震云台！）",
+      "movementSteps": [
+        "跨上车保持正常骑行弯腰姿态，微调俯仰角让车把刚好露在画面底边",
+        "按下顶部快门键开始录制，骑行中专注安全看路，切忌低头操作屏幕",
+        "遇到海湾弯道或林荫隧道时顺畅压弯通过，第一视角沉浸感满分"
+      ],
+      "gear": [
+        "磁吸挂脖/胸带/头盔下巴支架",
+        "防风棉贴（高速摩旅强烈建议）"
+      ],
+      "postTip": "连接影石 App 可叠加上手机/手表的 GPS 速度仪表盘贴纸，骑行大片瞬间专业感爆棚！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/cycling-motorcycle-pov.jpg",
+      "alt": "沿海公路骑行第一视角车把与风光参考构图",
+      "searchQuery": "cycling scenic coastal road bicycle pov sunlight",
+      "fallbackQuery": "bicycle riding mountain road sunny"
+    }
+  },
+  {
+    "id": "hiking-mountain-trail",
+    "title": "徒步爬山与山脊穿越",
+    "subtitle": "解放双手稳录每一步，翻越山顶的震撼开阔感",
+    "mediaType": "video",
+    "category": "户外运动",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "爬山",
+      "徒步",
+      "登山",
+      "山脊",
+      "户外徒步",
+      "武功山",
+      "泰山",
+      "黄山",
+      "登山杖"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "拍远处山脊队友剪影可双击 2x",
+      "extraSwitch": "推荐夹在背包肩带快拆夹上，按一下拍 10 秒再熄屏最省电！"
+    },
+    "paramReasons": [
+      "徒步往往耗时半天以上，4K 30fps 比 60fps 省电省存储空间约 40%，而且自动开启 Active HDR 兼顾树荫台阶与刺眼山顶天空",
+      "【高防抖】彻底抹平跨台阶、崎岖山路带来的剧烈上下颠簸",
+      "开启【熄屏快拍（QuickCapture）】，想拍直接按顶部快门开录，按停自动关机，一块电池够爬整座山！"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "省电快拍配置",
+        "action": "将相机夹在双肩包肩带快拆夹或磁吸挂脖上，解放双手握登山杖"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，锐度【低】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【降风噪】抵御山顶大风"
+      }
+    ],
+    "pitfalls": [
+      "爬山千万不要一直开着录 1 小时，既发烫又耗光电池还没法剪！只在“起步登山口、穿行森林、陡坡喘气瞬间、登顶云开雾散”这些节点各拍 8 秒",
+      "挂在背包肩带如果松垮晃动画面会忽左忽右，务必把肩带收紧贴合身体"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "山道阶梯前景延伸 + 登顶开阔揭示镜头",
+      "tips": [
+        "最感人的爬山“高潮转场”：先压低镜头只拍脚下石阶走 3 秒，登顶瞬间缓缓抬头展现豁然开朗的连绵群山！",
+        "走到开阔山脊时把相机放路边石头上，拍一段自己迎着山风走过镜头前的第三人称空镜（记得走回来拿相机！）"
+      ],
+      "positionType": "chest_pov",
+      "positionDesc": "背包肩带夹第一视角解放双手，登顶处摘下稳持拍全景",
+      "movementSteps": [
+        "穿行林间或攀登陡阶时按快门录 6 秒第一视角喘息与风景",
+        "快登顶视野豁然开朗那一刻，从脚下台阶缓缓抬头揭示整片群山",
+        "在山顶立好小脚架拍一段自己张开双臂或喝水打卡的背影纪念"
+      ],
+      "gear": [
+        "背包肩带快拆夹",
+        "备用电池+充电宝"
+      ],
+      "postTip": "剪辑时把几段 3 秒的喘气/脚步特写与登顶壮丽全景切在一起，成就感隔屏溢出！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/hiking-mountain-trail.jpg",
+      "alt": "高山徒步山脊小道与登山者参考构图",
+      "searchQuery": "hiking mountain ridge trail backpacker scenic peaks",
+      "fallbackQuery": "mountain hiking trail view"
+    }
+  },
+  {
+    "id": "running-marathon-pov",
+    "title": "海边晨跑/城市夜跑记录",
+    "subtitle": "脚步零抖动不晃眼，清晨微风或城市夜跑双适配",
+    "mediaType": "video",
+    "category": "户外运动",
+    "lighting": "日出日落",
+    "difficulty": "入门",
+    "aliases": [
+      "跑步",
+      "晨跑",
+      "夜跑",
+      "马拉松",
+      "慢跑",
+      "越野跑",
+      "跑步vlog",
+      "运动打卡"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "抖动模糊改善",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "★ 夜跑提醒：天黑跑步请立刻切换【纯净夜景 4K30 + 标准防抖 + 关闭抖动模糊改善】！"
+    },
+    "paramReasons": [
+      "白天/晨跑节奏快上下起伏剧烈，4K 60fps + 高防抖 +【抖动模糊改善】让跑道和风景像滑冰一样平稳锐利",
+      "海边清晨和江边跑步风大，【降风噪】保你边跑边喘气说话也能听清",
+      "若切换到夜跑暗光环境，需改用纯净夜景并关闭抖动模糊改善避免画面过暗"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "白天/晨跑选【普通录像】；天黑夜跑改切【纯净夜景】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "白天选 4K / 60fps +【高防抖】；夜跑选 4K / 30fps +【标准防抖】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "白天曝光预设选【抖动模糊改善】，开【人脸优先测光】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "跑步时千万不要把手臂跟着步伐剧烈前后猛甩，拍片段的那 10 秒稍微把拿相机的手臂端稳在胸前或侧前方，成片立刻丝滑两倍！",
+      "马拉松长跑别全程一直开着录，手会酸且耗电快，挑起跑、打卡地标、冲线时刻各拍 10 秒最出片"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "侧前方反手自拍奔跑 + 跑道引导线第一视角",
+      "tips": [
+        "最燃跑步视角：手持短自拍杆伸向斜前方 45° 朝自己拍，阳光从背后洒在肩头，身旁海滨跑道飞速后退！",
+        "顺手把相机放在海边跑道长椅上，拍 5 秒自己迎着朝阳跑过镜头的固定空镜当片头"
+      ],
+      "positionType": "selfie_arm",
+      "positionDesc": "轻量短手柄握稳不剧烈摆臂，自拍时伸向斜前方 45° 展现奔跑姿态与跑道",
+      "movementSteps": [
+        "开跑前放路边低机位拍 5 秒系鞋带或起步跑离镜头的远景",
+        "跑步途中短自拍杆伸向前侧 45°，保持手臂相对稳定录 8 秒边跑边打招呼",
+        "切回朝前录 5 秒迎着海面朝阳奔跑的第一视角"
+      ],
+      "gear": [
+        "轻量防滑短手柄",
+        "防丢腕带"
+      ],
+      "postTip": "结合手机运动手表的配速、公里数数据贴纸（影石 App 支持导入佳明/苹果手表数据），自律跑步 Vlog 质感满分！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/running-marathon-pov.jpg",
+      "alt": "海滨清晨日出跑步与跑道构图参考",
+      "searchQuery": "runner jogging sunrise coastal road beach morning",
+      "fallbackQuery": "running morning sunrise road fitness"
+    }
+  },
+  {
+    "id": "camping-bonfire-night",
+    "title": "户外露营与篝火晚会",
+    "subtitle": "留住跳跃火苗暖橙氛围，帐篷星光温馨纯净",
+    "mediaType": "video",
+    "category": "户外运动",
+    "lighting": "夜晚灯光",
+    "difficulty": "进阶",
+    "aliases": [
+      "露营",
+      "篝火",
+      "野餐",
+      "帐篷",
+      "篝火晚会",
+      "营地",
+      "烧烤",
+      "户外过夜"
+    ],
+    "quickParams": {
+      "mode": "纯净夜景 (PureVideo)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "低"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "手动 4600K（保留浓郁暖火光而不发黄过头）",
+      "colorProfile": "标准",
+      "filter": "无（或胶片滤镜）",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "拍火星跳跃/烤肉特写可双击 2x",
+      "extraSwitch": "立体声录下木柴噼啪燃烧与吉他欢笑声！"
+    },
+    "paramReasons": [
+      "露营夜晚极暗但火焰和帐篷灯局部很亮，【纯净夜景】4K30 + EV -0.3 能把夜空和草地降噪拍净，又不让篝火炸成白块",
+      "手动锁 4600K 白平衡能完美留住营地氛围灯的温暖橘色，不被自动白平衡洗白",
+      "【立体声】留住柴火噼啪爆裂与昆虫蛙鸣，代入感治愈爆棚"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【纯净夜景 (PureVideo)】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖选【低】（架脚架可直接【关闭】）"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，ISO 上限 1600，白平衡 4600K，开【人脸优先测光】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【立体声】留住篝火噼啪声"
+      }
+    ],
+    "pitfalls": [
+      "千万别把相机架在离篝火太近的上风口或正上方！热浪与飞溅火星会烤坏外壳和镀膜，保持 1 米以上安全距离，想拍特写用 2x 清晰变焦",
+      "暗光营地尽量用迷你三脚架架稳拍固定/慢移镜头，少剧烈走动"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "篝火暖光前景 + 发亮帐篷三角几何中景",
+      "tips": [
+        "让篝火或煤油灯占据画面左/右下方三分点发出暖光，中后景是一顶亮起暖黄灯光的尖顶帐篷，露营氛围天花板！",
+        "大家围坐碰杯时把相机放低放在草地或蛋卷桌上，翻转屏朝上观察构图，亲密感十足"
+      ],
+      "positionType": "tripod_fixed",
+      "positionDesc": "迷你三脚架支在草地或蛋卷桌上低角度拍摄，或手持极慢平移",
+      "movementSteps": [
+        "先架起迷你脚架定拍 6 秒篝火噼啪燃烧与飘升火星（留原声！）",
+        "稍微后退把亮灯的帐篷、星星灯串与围坐聊天的朋友一同框入",
+        "双击 2x 清晰变焦拍 4 秒烧烤滋滋冒油或手冲热咖啡特写"
+      ],
+      "gear": [
+        "迷你三脚架（必备）",
+        "营地暖色串灯/氛围灯（极佳补光道具）"
+      ],
+      "postTip": "别忘了夜深关掉营地大灯后，直接用三脚架顺手拍一段星空延时（场景 #50）！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/camping-bonfire-night.jpg",
+      "alt": "户外露营夜晚发光帐篷与篝火氛围参考构图",
+      "searchQuery": "camping tent glowing night campfire bonfire forest",
+      "fallbackQuery": "campfire tent night camping warm light"
+    }
+  },
+  {
+    "id": "amusement-park-rollercoaster",
+    "title": "游乐园过山车与刺激项目",
+    "subtitle": "第一视角肾上腺素狂飙，或翻转屏拍尖叫表情",
+    "mediaType": "video",
+    "category": "户外运动",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "游乐园",
+      "迪士尼",
+      "环球影城",
+      "过山车",
+      "摩天轮",
+      "激流勇进",
+      "刺激项目",
+      "主题乐园"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "运动广角 (ActionView)",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "抖动模糊改善",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "★ 安全第一：严禁不绑安全带手持！必须征得工作人员允许并使用牢固胸带/腕带"
+    },
+    "paramReasons": [
+      "高速俯冲失重瞬间极快，4K 60fps + 高防抖 +【运动广角】既稳如泰山又完美保留轨道俯冲的惊险视觉",
+      "若镜头朝向自己拍尖叫大笑，打开【人脸优先测光】防止头顶蓝天过亮把脸拍黑",
+      "高速气流极强，必开【降风噪】才能在狂风中留住爆笑尖叫声"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "安全合规确认",
+        "action": "先询问工作人员是否允许穿戴式运动相机；必须牢固固定在胸带或专用腕带，严禁伸出自拍杆！"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【运动广角 (ActionView)】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "开【人脸优先测光】，曝光预设【抖动模糊改善】，顶滑开【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "许多大型过山车绝对禁止手持任何设备（跌落会砸伤下方游客！），只能穿戴牢固胸带或遵守园区规定，千万不要偷偷单手举相机！",
+      "如果坐夜间灯光项目或室内过山车（如创极速光轮），提前切到【纯净夜景 4K30】"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "正对轨道第一视角俯冲 / 或翻转屏表情包记录",
+      "tips": [
+        "穿戴胸带朝前：在最高点悬停那一刻正好框出整个游乐园全景与垂直轨道，俯冲瞬间极具视觉冲击",
+        "旋转木马/摩天轮/碰碰车等温和项目：放心开启翻转屏拍双人开心互动与城堡背景"
+      ],
+      "positionType": "chest_pov",
+      "positionDesc": "高速项目严格采用牢固胸带；温和项目（旋转木马/摩天轮）手持短柄拍互动",
+      "movementSteps": [
+        "在安全压杆落锁前提前按下录制键开始录影，全程双手抓紧安全扶手",
+        "爬升到最高点时可稍微挺胸让胸带视角越过前方座椅看清轨道全貌",
+        "温和项目如摩天轮可贴近玻璃拍城堡日落，旋转木马用 4K60 拍慢放氛围大片"
+      ],
+      "gear": [
+        "专业固定胸带/手腕魔术贴带（高速项目禁带自拍杆）"
+      ],
+      "postTip": "在俯冲瞬间前 0.5 秒保留心跳喘息声，下坠瞬间配燃爆鼓点，快乐翻倍！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/amusement-park-rollercoaster.jpg",
+      "alt": "游乐园过山车轨道与晴天蓝天参考构图",
+      "searchQuery": "amusement park roller coaster tracks blue sky sunny",
+      "fallbackQuery": "theme park ferris wheel roller coaster"
+    }
+  },
+  {
+    "id": "restaurant-food-closeup",
+    "title": "餐厅美食探店高颜值特写",
+    "subtitle": "去畸变 + 2x 清晰变焦，运动相机也能拍出诱人美食大片",
+    "mediaType": "photo",
+    "category": "美食萌宠",
+    "lighting": "室内暗光",
+    "difficulty": "入门",
+    "aliases": [
+      "美食",
+      "探店",
+      "吃饭",
+      "餐厅",
+      "菜品",
+      "甜品",
+      "拍吃的",
+      "下午茶拍照",
+      "美食拍照"
+    ],
+    "quickParams": {
+      "mode": "普通拍照",
+      "resolution": "12MP",
+      "fps": null,
+      "aspectRatio": "4:3",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "+0.3",
+      "isoMax": "800",
+      "shutter": "自动",
+      "whiteBalance": "手动 5400K（让食物色泽暖润有食欲）或 自动",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "不适用",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "★ 必开：双击屏幕开启 2x 清晰变焦！",
+      "extraSwitch": "顶部下滑关闭快门提示音，利用窗边自然光拍摄"
+    },
+    "paramReasons": [
+      "运动相机原生广角拍饭菜会把圆盘子拉成奇怪椭圆！切【去畸变 + 12MP + 双击 2x 清晰变焦】立刻把盘子变规整、主体饱满诱人",
+      "食物最怕拍得灰暗发蓝（看了没胃口），EV +0.3 +【鲜艳】+ 偏暖色温让菜品色泽油亮流口水",
+      "记住：12MP 模式下才能使用 2x 清晰变焦且室内暗光噪点更低"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通拍照】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选择 12MP（4:3，解锁 2x 清晰变焦）"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变 (Dewarp)】"
+      },
+      {
+        "gesture": "double_tap",
+        "label": "双击屏幕中央",
+        "action": "务必开启【2x 清晰变焦】聚焦菜品！"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV +0.3，色彩选【鲜艳】，白平衡 5400K（室内冷白灯时极有用）"
+      }
+    ],
+    "pitfalls": [
+      "注意 Ace Pro 最近对焦距离约 40cm！贴得太近（15cm）画面会发虚糊掉，所以一定要【退后到 45cm 左右再开 2x 清晰变焦】，清晰又饱满！",
+      "俯拍时留心别让自己的脑袋或手臂在盘子上投下一大块黑影"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "45° 经典食客视角 / 90° 满桌上帝俯拍",
+      "tips": [
+        "汉堡、拉面、蛋糕等有立体高度的食物：用 45° 斜俯拍或干脆放平桌面平拍，展现层次感",
+        "摆盘精致的一整桌菜、咖啡杯和餐具：站起来 90° 垂直顶拍，把几只盘子按三角形错落排开"
+      ],
+      "positionType": "top_down",
+      "positionDesc": "距食物 45cm 以上并开启 2x 清晰变焦，45° 俯拍单品或 90° 垂直顶拍满桌美食",
+      "movementSteps": [
+        "把杂乱纸巾、手机和塑料袋清出桌面，留出整洁餐具与饮品陪衬",
+        "退到 45cm 距离并双击 2x 清晰变焦，调整角度避开身体阴影",
+        "请同行小伙伴拿筷子夹起食物或淋酱汁瞬间抓拍，画面瞬间活起来！"
+      ],
+      "gear": [
+        "擦镜布（防餐厅热气起雾）"
+      ],
+      "postTip": "尽量抢靠窗位，自然侧窗光拍出来的食物质感秒杀任何餐厅头顶白炽灯！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/restaurant-food-closeup.jpg",
+      "alt": "餐厅高颜值美食特写 45° 俯拍构图参考",
+      "searchQuery": "gourmet restaurant food dish closeup table delicious",
+      "fallbackQuery": "delicious food plate restaurant table"
+    }
+  },
+  {
+    "id": "cooking-sizzle-food-video",
+    "title": "火锅/烧烤/铁板滋滋动态美食",
+    "subtitle": "4K 60帧慢放升格，沸腾油花与拉丝流口水",
+    "mediaType": "video",
+    "category": "美食萌宠",
+    "lighting": "室内暗光",
+    "difficulty": "入门",
+    "aliases": [
+      "火锅",
+      "烧烤",
+      "烤肉",
+      "拉丝",
+      "美食视频",
+      "探店视频",
+      "冒热气",
+      "铁板烧",
+      "煮沸"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "低"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "手动 5400K（让红油/烤肉焦香诱人）",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "指向性收音",
+      "exposurePreset": "防闪烁",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "★ 必开：双击屏幕 2x 清晰变焦（离锅 45cm 防油烟+保对焦）",
+      "extraSwitch": "防闪烁必须打开，消除火锅店顶灯频闪黑条"
+    },
+    "paramReasons": [
+      "火锅翻滚、芝士拉丝、淋热油、涮肥牛用 4K 60fps 拍下来，剪辑时放慢 0.5x 宛如《舌尖上的中国》！",
+      "保持 45cm 安全距离 +【双击 2x 清晰变焦】，既刚好在清晰对焦区，又不会被热油和水蒸气糊满镜头",
+      "【指向性收音】把咕嘟咕嘟冒泡与烤肉滋滋声录得超清晰"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖【低】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变】，随后双击屏幕开启【2x 清晰变焦】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "曝光预设选【防闪烁】，色彩【鲜艳】，白平衡 5400K"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【指向性收音】对准锅子收滋滋声"
+      }
+    ],
+    "pitfalls": [
+      "切勿把镜头直接凑到滚烫火锅正上方 15cm 处，一秒钟就会蒙上一层水雾而且超出最近对焦距离变模糊！斜 45° 退后 45cm 用 2x 变焦才最清",
+      "如果餐厅灯光昏暗到 60fps 画面发暗噪点重，改切【普通录像 4K 30fps】或【纯净夜景 4K 30fps】"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "2x 微距感聚焦动作（夹起/淋汁/翻面）",
+      "tips": [
+        "干拍一锅静止的菜很无聊，一定要有【互动动作】：筷子夹起毛肚蘸油碟、勺子舀起红汤缓慢倒回、剪刀剪开流心烤肉！",
+        "双手把肘部撑在餐桌边缘当固定云台，画面稳如专业商拍"
+      ],
+      "positionType": "top_down",
+      "positionDesc": "距锅边约 45cm 斜 45° 架稳，开 2x 变焦让翻滚红汤和筷子动作占满画面",
+      "movementSteps": [
+        "先找好角度退后 45cm 开 2x，确认画面无频闪、对焦锋利",
+        "按开始录制后提示同伴缓慢夹起一块挂满红油的肉/淋下酱汁（动作越慢越诱人）",
+        "同步微微向侧面平移 5cm，拍完 5 秒立刻停止"
+      ],
+      "gear": [
+        "擦镜布（防热气油烟）",
+        "桌面迷你脚架"
+      ],
+      "postTip": "原音滋滋声留大一点 + 画面放慢 0.5x，发朋友圈简直是深夜放毒核武器！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/cooking-sizzle-food-video.jpg",
+      "alt": "热气腾腾火锅烧烤动态美食特写参考构图",
+      "searchQuery": "hotpot bbq sizzling grill food steam delicious",
+      "fallbackQuery": "barbecue grill meat flames sizzling food"
+    }
+  },
+  {
+    "id": "zoo-aquarium-animals",
+    "title": "动物园与水族馆隔玻璃拍动物",
+    "subtitle": "消除玻璃反光鬼影，水母深蓝隧道梦幻纯净",
+    "mediaType": "video",
+    "category": "美食萌宠",
+    "lighting": "室内暗光",
+    "difficulty": "进阶",
+    "aliases": [
+      "水族馆",
+      "海洋馆",
+      "动物园",
+      "海底世界",
+      "水母",
+      "企鹅",
+      "大熊猫",
+      "玻璃反光",
+      "拍动物"
+    ],
+    "quickParams": {
+      "mode": "纯净夜景 (PureVideo)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "低"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "防闪烁",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "户外动物园拍远处的熊猫/长颈鹿必开 2x 清晰变焦！",
+      "extraSwitch": "★ 关闭机身【指示灯】防红灯映在玻璃上！户外动物园请改切普通录像 4K60"
+    },
+    "paramReasons": [
+      "水族馆和夜行馆漆黑一片只有鱼缸亮灯，【纯净夜景】4K30 + EV -0.3 让荧光水母和蓝色深海隧道通透绚丽、毫无雪花噪点",
+      "关闭机身前面红/蓝指示灯，否则玻璃会把你的相机灯拍成一道鬼影反光！",
+      "在阳光充足的户外动物园拍熊猫/鸟类时，切换【普通录像 4K60 + 双击 2x 清晰变焦】抓拍呆萌慢放动作"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "先关闭【指示灯】和【提示音】（严禁拍动物用闪光灯！）"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "水族馆暗厅切【纯净夜景】；户外阳光动物园切【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "水族馆选 4K / 30fps 防抖【低】；户外选 4K / 60fps"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，色彩【鲜艳】，曝光预设【防闪烁】"
+      },
+      {
+        "gesture": "double_tap",
+        "label": "拉近动物细节",
+        "action": "隔较远看大熊猫或小水母时双击屏幕开启【2x 清晰变焦】"
+      }
+    ],
+    "pitfalls": [
+      "水族馆最大翻车是【玻璃反光】把后排游客手机屏幕全映在鱼缸上！绝招：把镜头直接【轻贴紧在亚克力玻璃表面】，反光瞬间 100% 消失！",
+      "绝对不要拍打玻璃惊吓动物，也不要把镜头隔着铁丝网远拍（凑近让镜头穿过网孔或紧贴网面就能虚化掉铁网）"
+    ],
+    "framing": {
+      "overlayDefault": "center",
+      "compositionTitle": "海底隧道人物背影剪影 + 镜头紧贴玻璃无反光",
+      "tips": [
+        "海洋馆最绝美机位：站在蓝色巨幕鱼缸前退后 2 米，请同行者走近玻璃仰望鱼群或张开双臂，拍下人物深色剪影与游过的魔鬼鱼！",
+        "拍发光水母时把镜头轻贴玻璃稳住不动，让透明水母从画面角落缓慢飘进聚光区"
+      ],
+      "positionType": "glass_press",
+      "positionDesc": "拍鱼缸特写时镜头直接轻贴玻璃消除一切反光；拍大缸剪影时退后 2 米低位仰拍",
+      "movementSteps": [
+        "关闭相机所有指示灯，确认穿深色外套或用另一只手在镜头旁遮住走廊杂光",
+        "拍水母/海龟特写时将镜头轻轻抵住玻璃稳拍 6 秒，绝不晃动",
+        "走到巨幕大洋池前退后，拍人物在蓝光鱼群前的震撼剪影背影"
+      ],
+      "gear": [
+        "擦镜布",
+        "深色衣物减少玻璃倒影"
+      ],
+      "postTip": "户外动物园拍大熊猫啃竹子，用 4K60 + 2x 变焦后期慢放，毛茸茸的呆萌感爆棚！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/zoo-aquarium-animals.jpg",
+      "alt": "水族馆蓝光玻璃巨幕与发光水母鱼群参考构图",
+      "searchQuery": "aquarium blue tunnel jellyfish marine fish silhouette",
+      "fallbackQuery": "jellyfish glowing blue aquarium"
+    }
+  },
+  {
+    "id": "street-cat-pet-lowangle",
+    "title": "旅途偶遇猫咪/萌宠低角度",
+    "subtitle": "90° 翻转屏贴地平视毛孩子，治愈感直击心坎",
+    "mediaType": "video",
+    "category": "美食萌宠",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "猫",
+      "猫咪",
+      "小狗",
+      "宠物",
+      "萌宠",
+      "流浪猫",
+      "景区猫",
+      "故宫猫",
+      "动物特写"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "怕吓跑胆小猫咪时务必开启 2x 清晰变焦远拍！",
+      "extraSwitch": "上翻 90° 触摸屏腰平取景，不用趴地上也能贴地拍！"
+    },
+    "paramReasons": [
+      "小动物动作转瞬即逝（甩头、打哈欠、跑过来蹭镜头），4K 60fps 方便后期 0.5x 慢放定格萌瞬间",
+      "【90° 翻转屏】是拍萌宠神技：把机身放到离地面 10cm 处，你蹲着低头看翻转屏就行，不用脏衣服趴地上",
+      "【去畸变 + 2x 清晰变焦】在 1 米外就能把猫咪大脸拍饱满，不惊动怕生的小家伙"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "翻转 90° 屏幕",
+        "action": "将触摸屏向上翻折 90° 朝上，方便极低角度低头看画面"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖【标准】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变 (Dewarp)】，若猫咪怕生双击开【2x 清晰变焦】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "锐度调【低】让毛发蓬松柔软不扎眼"
+      }
+    ],
+    "pitfalls": [
+      "99% 的小白拍猫狗都是站着往下俯拍（“上帝居高临下视角”），拍出来腿短没灵魂！一定要把镜头降到和猫狗眼睛一样高！",
+      "遇到陌生流浪猫狗保持 40cm 以上礼貌距离，既防抓伤也避免太近超出最近对焦距离变虚"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "完全贴地与动物眼睛齐平 + 眼神光捕捉",
+      "tips": [
+        "将相机直接放地面石阶上，镜头高度与小猫眼睛平齐，猫咪立刻拥有电影主角般的尊贵气场",
+        "让猫面对天空或窗光方向，眼里会出现亮晶晶的白色高光点（眼神光），萌度翻倍！"
+      ],
+      "positionType": "low_angle",
+      "positionDesc": "机身几乎贴地（离地 5~15cm）与宠物视线平齐，翻起屏幕 90° 轻松构图",
+      "movementSteps": [
+        "放轻脚步在 1 米外蹲下，把相机降到和猫咪眼睛同高",
+        "轻柔“咪咪”呼唤吸引它看一眼镜头，按下录制保持 6 秒稳定画面",
+        "若猫咪大方走向镜头嗅探，保持原地不动录下它可爱的凑近特写！"
+      ],
+      "gear": [
+        "迷你小手柄"
+      ],
+      "postTip": "保留猫咪呼噜声或轻叫原声，再把伸懒腰/回头那 2 秒调 0.5x 慢放，治愈感爆棚！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/street-cat-pet-lowangle.jpg",
+      "alt": "低角度平视街角晒太阳小猫参考构图",
+      "searchQuery": "cute street cat sunlight low angle eye level closeup",
+      "fallbackQuery": "cat sitting street sunlight cute"
+    }
+  },
+  {
+    "id": "train-plane-window-view",
+    "title": "高铁/飞机舷窗外风景",
+    "subtitle": "消除车窗玻璃反光，移动延时浓缩千里旅途",
+    "mediaType": "timelapse",
+    "category": "交通旅途",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "高铁",
+      "火车",
+      "飞机",
+      "机窗",
+      "舷窗",
+      "车窗",
+      "坐车",
+      "在路上",
+      "云层",
+      "移动延时"
+    ],
+    "quickParams": {
+      "mode": "移动延时 (TimeShift)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "倍速选【自动】或【6x】；飞机起降穿云时改用【普通录像 4K 60fps】实时录！"
+    },
+    "paramReasons": [
+      "高铁穿越山川湖泊或飞机滑行穿云，用【移动延时 (TimeShift)】把 3 分钟旅途浓缩成 15 秒丝滑大片，是旅行 Vlog 绝佳开场！",
+      "飞机舷窗外高空云海阳光极其耀眼，EV -0.3 保住棉花糖般的云海细节不过曝",
+      "想拍窗外飞逝风景的唯美慢放（如绿皮火车过桥、高铁落日），也可直接切【普通录像 4K 60fps】"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "防玻璃反光大法",
+        "action": "关闭机身前指示灯，镜头尽量贴近舷窗玻璃（留 1cm 避震动），并用外套或手掌遮挡周围车厢灯光"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "长途巡航切【移动延时 (TimeShift)】；起飞降落瞬时美景切【普通录像 4K60】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps，倍速选【6x】或【自动】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV 调至 -0.3，锐度【中】"
+      }
+    ],
+    "pitfalls": [
+      "车厢内亮灯时（尤其是傍晚进隧道）玻璃瞬间变成镜子把你和后排乘客全映出来！务必关闭机身指示灯、拉近贴窗并用手遮住镜边漏光",
+      "飞机起降滑行阶段请遵守机组安全指令，不要使用大型吸盘粘在舷窗上，全程轻拿手中即可"
+    ],
+    "framing": {
+      "overlayDefault": "frame",
+      "compositionTitle": "椭圆形舷窗框式构图 + 机翼压边定视觉",
+      "tips": [
+        "拍飞机窗外不要只怼着光秃秃蓝天拍！微微退后 10cm 把椭圆舷窗边框和窗外机翼带入画面一角，立刻交代“我正在飞向远方”的故事感",
+        "高铁窗外拍落日或沿途田野，用一侧车窗框或桌板上的咖啡杯当前景更有旅途松弛味"
+      ],
+      "positionType": "glass_press",
+      "positionDesc": "贴近车窗避反光（留微缝避车体高频震动），或用椭圆形机窗做前景框",
+      "movementSteps": [
+        "先找一块干净无划痕的窗户区域，用纸巾擦掉窗玻璃内侧油渍",
+        "稳稳贴靠窗边支起手肘，确保机翼或窗框占据边角 1/4",
+        "录制 1~2 分钟移动延时（成片约 10~15 秒），绝佳旅行转场素材到手！"
+      ],
+      "gear": [
+        "小吸盘支架（仅限高铁平稳段使用）",
+        "擦镜布"
+      ],
+      "postTip": "把飞机穿出云层的移动延时放在整支旅行 Vlog 最开头前 5 秒，立刻抓住观众眼球！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/train-plane-window-view.jpg",
+      "alt": "飞机舷窗机翼云海与旅途窗景参考构图",
+      "searchQuery": "airplane window wing clouds sunset aerial view",
+      "fallbackQuery": "airplane wing clouds sky window view"
+    }
+  },
+  {
+    "id": "roadtrip-car-interior",
+    "title": "自驾游车内第一视角/仪表台",
+    "subtitle": "车内车外明暗同时清晰，副驾欢笑与公路尽收眼底",
+    "mediaType": "video",
+    "category": "交通旅途",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "自驾",
+      "自驾游",
+      "开车",
+      "车内",
+      "副驾",
+      "公路旅行",
+      "房车",
+      "吸盘",
+      "方向盘视角"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "标准"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "无（默认）",
+      "activeHdr": true,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "★ 必须选 4K 30fps（一代 Active HDR 救车内外极大光比！）"
+    },
+    "paramReasons": [
+      "车内暗、挡风玻璃外烈日亮，是全旅游光比最恐怖的场景之一！一代 Ace Pro 必须用【4K 30fps】激活 Active HDR，才能同时看清车里的人和窗外雪山公路",
+      "车内无强风，音频切【立体声】完美录下车里车载音乐和朋友谈笑声",
+      "开【人脸优先测光】拍主副驾聊天，避免车窗太亮导致人脸死黑"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "安全安装位置",
+        "action": "吸盘装在前挡风副驾侧靠上或中控遮阳板夹，严禁遮挡驾驶员视线和气囊弹出区！"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "务必选 4K / 30fps（开启 Active HDR），防抖【标准】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，拍车内人开【人脸优先测光】，锐度【低】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【立体声】；若想做自驾行车记录循环录制可切【循环录影】"
+      }
+    ],
+    "pitfalls": [
+      "切忌选 4K 60fps 拍车内视角！没有 Active HDR 的话，要么窗外惨白一片啥也看不见，要么车里漆黑一团",
+      "行车途中严禁驾驶员边开车边操作相机！全程由副驾或语音控制操作，且尽量选停靠观景台时整理支架"
+    ],
+    "framing": {
+      "overlayDefault": "frame",
+      "compositionTitle": "后排中轴贯穿驾驶舱看公路 / 副驾侧窗外景",
+      "tips": [
+        "最电影感自驾机位：把相机架在前后排扶手箱中间偏上位置朝前拍，左右是主副驾侧影和方向盘，正前方挡风玻璃像IMAX巨幕一样展开公路风光！",
+        "车内前挡风玻璃反光严重时，尽量把中控台上反光的白纸、塑料膜移走"
+      ],
+      "positionType": "tripod_fixed",
+      "positionDesc": "牢固吸盘固定于副驾侧玻璃或后排头枕支架，安全不挡驾驶员视线",
+      "movementSteps": [
+        "发车前在静止状态固定支架并检查画面是否遮挡视线、是否清晰看清窗外风景",
+        "开车上绝美路段后由副驾按录制或语音喊“开始录像”，录 15 秒聊天+公路片段",
+        "可把一段 10 分钟盘山公路录成【移动延时 (TimeShift)】，发卡弯飞驰感超爽！"
+      ],
+      "gear": [
+        "车用强力吸盘支架/头枕支架",
+        "车载充电线（长途边充边录）"
+      ],
+      "postTip": "夏季前挡风阳光直射下车内温度极高，长时间录制记得对着空调出风口吹风防过热。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/roadtrip-car-interior.jpg",
+      "alt": "自驾游车内挡风玻璃望向雪山公路参考构图",
+      "searchQuery": "road trip car dashboard view scenic mountain highway",
+      "fallbackQuery": "driving car view mountain road scenic"
+    }
+  },
+  {
+    "id": "ferry-cruise-sea-deck",
+    "title": "轮渡/游轮甲板出海航行",
+    "subtitle": "海浪摇晃也能锁死水平面，海风呼啸人声依然清",
+    "mediaType": "video",
+    "category": "交通旅途",
+    "lighting": "晴天强光",
+    "difficulty": "入门",
+    "aliases": [
+      "游轮",
+      "轮渡",
+      "坐船",
+      "出海",
+      "甲板",
+      "帆船",
+      "游艇",
+      "海鸥",
+      "船尾浪花"
+    ],
+    "quickParams": {
+      "mode": "普通录像",
+      "resolution": "4K",
+      "fps": 60,
+      "aspectRatio": "16:9",
+      "fov": "45°水平矫正",
+      "stabilization": "高"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.3",
+      "isoMax": "自动",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "降风噪",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": true,
+      "underwaterMode": false,
+      "clarityZoom": "拍追船海鸥或远处岛屿可双击 2x",
+      "extraSwitch": "★ 必须套手腕防丢绳！海风极大且甲板外直接是大海"
+    },
+    "paramReasons": [
+      "船身随海浪左右摇晃会让画面海平面一歪一斜极易看晕，开启【45°水平矫正 + 高防抖】让海平面纹丝不动！",
+      "4K 60fps 抓拍追船飞翔的海鸥和船尾翻滚白浪，后期 0.5x 慢放极度治愈",
+      "甲板海风呼啸，【降风噪】绝对必开"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "防丢防盐准备",
+        "action": "系紧防丢腕带！切勿单手把无保护相机悬空伸出船舷栏杆外"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【普通录像】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 60fps、16:9，防抖选【高】"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "切至【45°水平矫正】对抗船体左右晃动"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "EV -0.3，色彩【鲜艳】，顶滑音频选【降风噪】"
+      }
+    ],
+    "pitfalls": [
+      "轮渡和快艇甲板风浪极大，不系防丢绳手一滑相机直接沉入百米深海！一定要把腕带死死套在手腕上",
+      "坐快艇水花容易劈头盖脸溅满镜头，随时检查擦掉盐水雾滴，下船后淡水轻冲擦干"
+    ],
+    "framing": {
+      "overlayDefault": "leading",
+      "compositionTitle": "船尾白色尾流延伸线 + 栏杆人像迎风剪影",
+      "tips": [
+        "游轮/轮渡最经典机位是【船尾甲板】：站定拍船螺旋桨在湛蓝海面划出的长长雪白航迹，一路延伸向远方海岸线，浪漫到哭！",
+        "遇到成群追船的海鸥，站稳双手对准船尾天空拍 8 秒 4K60，剪成慢动作堪称绝美"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "站稳甲板栏杆内侧，双手稳握防丢短杆平拍海鸥或俯拍船尾白色尾浪",
+      "movementSteps": [
+        "在船尾护栏内套好腕带，以白色船栏杆一角为前景对准绵长白色尾浪拍 6 秒",
+        "请同行者扶栏迎风眺望海面，从斜后方缓慢横移拍下衣发飘扬的氛围感背影",
+        "若有海鸥贴近飞过，跟随海鸥轨迹流畅平移记录（后期 0.5x 慢放）"
+      ],
+      "gear": [
+        "防丢腕带（必备）",
+        "擦镜布（防海盐水雾）"
+      ],
+      "postTip": "黄昏返航时记得切回【4K 30fps + EV -0.7】拍海面金色落日（参考场景 #03）。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/ferry-cruise-sea-deck.jpg",
+      "alt": "游轮轮渡甲板出海与白色船尾海浪参考构图",
+      "searchQuery": "ferry cruise ship deck wake ocean sea view",
+      "fallbackQuery": "boat deck ocean wake blue sea"
+    }
+  },
+  {
+    "id": "concert-stage-show",
+    "title": "演唱会/音乐节/灯光秀现场",
+    "subtitle": "大屏舞美不过曝死白，荧光海氛围感拉满",
+    "mediaType": "video",
+    "category": "演出延时",
+    "lighting": "夜晚灯光",
+    "difficulty": "进阶",
+    "aliases": [
+      "演唱会",
+      "音乐节",
+      "灯光秀",
+      "演出",
+      "livehouse",
+      "舞台",
+      "看台",
+      "大屏过曝",
+      "追星"
+    ],
+    "quickParams": {
+      "mode": "纯净夜景 (PureVideo)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "去畸变 (Dewarp)",
+      "stabilization": "低"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "-0.7",
+      "isoMax": "1600",
+      "shutter": "自动",
+      "whiteBalance": "自动",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "指向性收音",
+      "exposurePreset": "防闪烁",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "★ 必开：看台或中后排双击屏幕 2x 清晰变焦！",
+      "extraSwitch": "EV 务必压低到 -0.7 ~ -1.0，防舞台聚光灯和 LED 大屏炸成白板！"
+    },
+    "paramReasons": [
+      "演唱会现场观众席全黑、舞台巨幕极亮，90% 小白拍成一坨刺眼白光就是因为没减 EV！压到【EV -0.7】舞台舞美与歌手立刻清晰无比",
+      "舞台 LED 巨幕刷新率极易出现滚动条纹，曝光预设选【防闪烁】精准压制",
+      "【指向性收音】聚焦前方舞台音响，略微减轻身旁邻座跑调大合唱的轰炸"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【纯净夜景 (PureVideo)】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，防抖选【低】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "★ EV 压到 -0.7（舞台特别亮拉到 -1.0），曝光预设【防闪烁】，ISO 上限 1600"
+      },
+      {
+        "gesture": "corner_fov",
+        "label": "点击右下角视角图标",
+        "action": "选【去畸变】，需要拉近舞台时双击屏幕开【2x 清晰变焦】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频选【指向性收音】，关闭指示灯与提示音"
+      }
+    ],
+    "pitfalls": [
+      "严禁高举长自拍杆遮挡后排观众视线（且绝大多数演唱会安检禁止带自拍杆和专业长焦，小巧 Ace Pro 徒手在胸口/眉间高度录制最文明！）",
+      "千万别用 16mm 超广角在山顶看台一直对着小蚂蚁大的舞台拍，广角留给拍【全场荧光棒灯海 + 舞台大氛围】才震撼！"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "下方荧光棒灯海前景 + 上方震撼舞台激光",
+      "tips": [
+        "充分发挥 Ace Pro 广角优势：把前排观众挥舞的荧光棒/灯光海放在画面下 1/3 做热烈前景，中上部展示巨型舞美与镭射激光，史诗现场感拉满！",
+        "高潮大合唱时可以把屏幕翻转 180°，快速拍 5 秒自己和朋友欢呼挥舞与背后灯光海同框的感动瞬间"
+      ],
+      "positionType": "eye_level",
+      "positionDesc": "双手稳握于下巴至额头之间（不高过头顶挡后排），稳拍不随音乐疯狂乱抖",
+      "movementSteps": [
+        "开场倒计时或亮灯瞬间用 1x 广角稳稳录下全场荧光海点亮的震撼大景",
+        "副歌高潮双击 2x 清晰变焦稳稳对准舞台舞美与喷火彩带特效",
+        "严守礼仪不遮挡他人，用眼睛享受现场，只记录最爱的 2~3 首副歌"
+      ],
+      "gear": [
+        "擦镜布（不带自拍杆，遵守场馆安检）"
+      ],
+      "postTip": "如果现场实在音量爆表，稍微用手指轻轻虚挡（非堵死）机身麦克风孔附近可减缓破音。"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/concert-stage-show.jpg",
+      "alt": "演唱会舞台灯光激光与全场观众灯海参考构图",
+      "searchQuery": "concert stage lights crowd glow sticks music festival night",
+      "fallbackQuery": "music concert stage spotlight crowd"
+    }
+  },
+  {
+    "id": "fireworks-night-sky",
+    "title": "海边/景区烟花秀拍摄",
+    "subtitle": "绽放烟花色彩艳丽不发白，夜空纯净零拖影",
+    "mediaType": "video",
+    "category": "演出延时",
+    "lighting": "夜晚灯光",
+    "difficulty": "进阶",
+    "aliases": [
+      "烟花",
+      "烟火",
+      "迪士尼烟花",
+      "跨年烟花",
+      "烟花秀",
+      "放烟花",
+      "礼花",
+      "浏阳烟花"
+    ],
+    "quickParams": {
+      "mode": "纯净夜景 (PureVideo)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "关闭"
+    },
+    "advancedParams": {
+      "exposureMode": "手动 (Manual)",
+      "ev": "手动控制",
+      "isoMax": "手动 ISO 400~800",
+      "shutter": "手动 1/60s",
+      "whiteBalance": "手动 4200K~4500K（夜空更深邃蓝黑）",
+      "colorProfile": "鲜艳",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "立体声",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "★ 新手偷懒法：不会调手动就切【纯净夜景 自动曝光 + EV -0.7】也极美！有脚架务必关闭防抖"
+    },
+    "paramReasons": [
+      "烟花在漆黑夜空瞬间爆出极强闪光，自动曝光常常反应慢半拍导致第一秒炸成一片白！手动锁【快门 1/60s + ISO 400~800】每一朵烟花颜色都像宝石般饱满（小白直接用自动 + EV -0.7 也很稳）",
+      "用三脚架固定拍摄时【关闭防抖】，视野更广且彻底消灭暗光电子防抖拖影",
+      "立体声录下烟花升空“咻——砰！”的震撼音效与人群欢呼"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "支起固定机位",
+        "action": "烟花升空位置固定，强烈建议架在迷你三脚架上仰拍"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【纯净夜景 (PureVideo)】（如发竖屏建议竖装相机或用自由比例）"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps、16:9，架三脚架时防抖选【关闭】（手持选【低】）"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "进阶切手动【1/60s + ISO 400~800】；小白保留自动并把【EV 拉至 -0.7】，色彩【鲜艳】"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "音频切【立体声】留住烟花炸裂与人群惊叹声"
+      }
+    ],
+    "pitfalls": [
+      "第一发烟花升空时往往比你预想的要高得多！提前把镜头微仰留足上方 70% 夜空，底部 30% 带入城堡、摩天轮或海面剪影，不要把烟花顶切掉！",
+      "尽量站在【上风口】位置观看和拍摄，站在下风口三分钟后满天浓烟什么都拍不到"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "下方 1/4 地标/人群剪影 + 上方 3/4 绚烂夜空",
+      "tips": [
+        "光拍黑夜里一团烟花太单调！底边务必带上城堡、海岸、桥梁或观景人群的黑色剪影，整幅画面才有磅礴故事感",
+        "因为装在三脚架上全程无需动手，按下录制后你就可以安心用肉眼享受漫天烟花浪漫啦！"
+      ],
+      "positionType": "tripod_fixed",
+      "positionDesc": "迷你三脚架架稳微仰 20°~30°，提前留出充裕上方天空高度",
+      "movementSteps": [
+        "提前 10 分钟看清风向选上风口占位，支好三脚架将城堡/海岸压在底部 1/4",
+        "第一发试探烟花炸开瞬间核对高度，若切顶迅速再微仰一点",
+        "全程不动机位静静录制压轴漫天烟花齐放的 30 秒绝美高潮！"
+      ],
+      "gear": [
+        "迷你三脚架（强烈推荐）",
+        "擦镜布"
+      ],
+      "postTip": "4K 烟花视频导进手机后，随时可以把最完美绽放的那一帧直接“视频截帧”保存成高清烟花壁纸照！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/fireworks-night-sky.jpg",
+      "alt": "夜空绚丽烟花与下方城市剪影倒影参考构图",
+      "searchQuery": "fireworks night sky reflection city celebration colorful",
+      "fallbackQuery": "fireworks night sky festival"
+    }
+  },
+  {
+    "id": "sunset-cloud-timelapse",
+    "title": "日落云海与车流固定延时",
+    "subtitle": "把 20 分钟风云变幻浓缩成 10 秒电影开场大片",
+    "mediaType": "timelapse",
+    "category": "演出延时",
+    "lighting": "日出日落",
+    "difficulty": "进阶",
+    "aliases": [
+      "延时",
+      "延时摄影",
+      "timelapse",
+      "云海延时",
+      "日落延时",
+      "车流延时",
+      "云朵流动",
+      "缩时摄影"
+    ],
+    "quickParams": {
+      "mode": "延时摄影 (Timelapse)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "自然广角",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "手动 (Manual)",
+      "ev": "锁定曝光防闪屏（日落跨度大可用自动）",
+      "isoMax": "ISO 100~400",
+      "shutter": "拍车流拖轨选慢快门；拍云朵选自动",
+      "whiteBalance": "手动 5500K（必须锁定！防色彩忽冷忽暖闪烁）",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "中",
+      "audio": "无声/不适用",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "★ 拍摄间隔口诀：快云/车流选 1~2 秒；日落慢云选 3~5 秒；至少拍够 10~15 分钟！"
+    },
+    "paramReasons": [
+      "延时摄影是零门槛提升旅行片逼格的神器！30fps 成片每秒需要 30 张画面，间隔 2 秒拍 10 分钟 = 整整 10 秒丝滑震撼风云变幻",
+      "【锁定白平衡（手动 5500K）】至关重要，否则自动白平衡会在 10 分钟内不断跳色导致画面像坏电视一样一闪一闪",
+      "必须固定三脚架或放稳石墩，任何触碰都会让整段延时突然跳帧"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "绝对稳固固定",
+        "action": "架在三脚架或平放牢固矮墙上（配重防大风吹倒），确认电量 >40%"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【延时摄影 (Timelapse)】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K / 30fps，间隔按场景选：【车流人潮 1~2s】、【日落云海 3~5s】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "白平衡务必切手动锁定（如 5500K）；拍从白天黑到夜晚的日落可保持自动曝光 + EV -0.5"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "调低屏幕亮度省电，开启网格线摆平地平线"
+      }
+    ],
+    "pitfalls": [
+      "拍延时最常见翻车就是【只拍了 2 分钟就手痒按停】！间隔 3 秒拍 2 分钟只能合成区区 1.3 秒视频，一眨眼就没了！请耐心等足 10~15 分钟",
+      "拍摄期间绝对不要去碰脚架，也别站在相机前面挡镜头，可以在旁边坐着喝杯咖啡静待奇迹"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "动静结合：1/3 静止建筑山峰 + 2/3 奔涌云海/车流",
+      "tips": [
+        "一定要有“静止参照物”（山峰、建筑、桥梁、灯塔）和“高速运动主体”（云层、太阳、车灯、船只、人流）形成动静强烈对比！",
+        "拍日出/日落延时提前确认太阳运行轨迹（斜升或斜落），把整个运动路线都预留在画框里"
+      ],
+      "positionType": "tripod_fixed",
+      "positionDesc": "三脚架稳固架设在观景台、阳台或山顶背风处，全程零触碰",
+      "movementSteps": [
+        "选好动静结合机位，打开网格线把地平线调到绝对水平",
+        "锁死手动白平衡，选好间隔秒数（日落推荐 3 秒），按下快门后双手离开相机",
+        "静静等待 15 分钟（相机屏幕会实时显示已合成的成片时长，凑够 10 秒再停！）"
+      ],
+      "gear": [
+        "稳固迷你三脚架（必备）",
+        "充电宝（拍 30 分钟以上超长延时建议接电）"
+      ],
+      "postTip": "把一段日落从金黄变成华灯初上的 10 秒延时放在旅行片转场处，瞬间拉出纪录片级质感！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/sunset-cloud-timelapse.jpg",
+      "alt": "日落云海城市车流延时摄影动静构图参考",
+      "searchQuery": "sunset clouds timelapse mountains city skyline dramatic sky",
+      "fallbackQuery": "dramatic sunset clouds mountain landscape"
+    }
+  },
+  {
+    "id": "starry-sky-starlapse",
+    "title": "星空与星轨奇观延时",
+    "subtitle": "一键自动拍出漫天繁星流动与绚丽同心圆星轨",
+    "mediaType": "timelapse",
+    "category": "演出延时",
+    "lighting": "漆黑星空",
+    "difficulty": "进阶",
+    "aliases": [
+      "星空",
+      "星星",
+      "银河",
+      "星轨",
+      "starlapse",
+      "拍星星",
+      "夜景星空",
+      "高原星空",
+      "露营看星星"
+    ],
+    "quickParams": {
+      "mode": "星空延时 (Starlapse)",
+      "resolution": "4K",
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "fov": "广角 (Wide)",
+      "stabilization": "不适用（拍照/固定三脚架）"
+    },
+    "advancedParams": {
+      "exposureMode": "自动 (Auto)",
+      "ev": "0",
+      "isoMax": "自动（星空模式自动长曝光高感）",
+      "shutter": "自动（单张长曝光约 15~25 秒）",
+      "whiteBalance": "手动 4000K（让深邃夜空呈现高级湛蓝而非发黄）",
+      "colorProfile": "标准",
+      "filter": "无",
+      "sharpness": "低",
+      "audio": "无声/不适用",
+      "exposurePreset": "无（默认）",
+      "activeHdr": false,
+      "facePriority": false,
+      "underwaterMode": false,
+      "clarityZoom": "无需开启",
+      "extraSwitch": "★ 必关【机身指示灯】！外接充电宝拍 1~2 小时；可在模式内选【星轨效果】直出拉丝星轨！"
+    },
+    "paramReasons": [
+      "影石专属【星空延时 (Starlapse)】彻底解放小白！无需懂复杂的赤道仪和后期堆栈，一键全自动长曝光拍出流动银河甚至直出拉丝星轨！",
+      "手动白平衡 4000K 让银河夜空呈现通透迷人的午夜幽蓝，避免受远处城镇灯光影响发泥黄",
+      "关闭指示灯防止红绿灯反射在前景石头、帐篷或镜头上造成怪异色斑"
+    ],
+    "menuSteps": [
+      {
+        "gesture": "hardware",
+        "label": "必备三脚架与电源",
+        "action": "稳固架设三脚架并接上充电宝（拍星空动辄 1~2 小时，拆掉电池盖仅在无露水干燥环境或直接插满电+外挂电池）"
+      },
+      {
+        "gesture": "swipe_down",
+        "label": "顶部下滑（快捷菜单）",
+        "action": "关闭【指示灯】与【提示音】，将屏幕亮度调至最低"
+      },
+      {
+        "gesture": "mode",
+        "label": "左右滑动切换模式",
+        "action": "切至【星空延时 (Starlapse)】"
+      },
+      {
+        "gesture": "swipe_up",
+        "label": "底部上滑（拍摄规格）",
+        "action": "选 4K、16:9，按喜好勾选是否开启【星轨效果】"
+      },
+      {
+        "gesture": "swipe_left",
+        "label": "右侧左滑（拍摄参数）",
+        "action": "白平衡手动锁定【4000K】，其余留自动一键开拍"
+      }
+    ],
+    "pitfalls": [
+      "大城市中心和满月夜晚（农历十三到十七）光污染太严重拍不出银河！必须在无云、远离城市灯光（高原/草原/海岛/沙漠）、农历初一前后新月夜拍",
+      "拍星空至少需要持续录制 40 分钟~2 小时（每 20~30 秒才拍 1 帧，拍 1 小时大约合成 4~6 秒绝美星空大片），一定要提前耐心规划时间并注意夜间镜头结露起雾！"
+    ],
+    "framing": {
+      "overlayDefault": "thirds",
+      "compositionTitle": "底部 1/5 山峦/帐篷黑色剪影 + 顶部 4/5 浩瀚星海",
+      "tips": [
+        "切忌镜头 90° 朝天只拍满屏黑底白点！底部 1/5 带入山脉轮廓、孤树、海面或一顶亮着微弱暖光的露营帐篷，画面立刻拥有地理杂志级史诗感",
+        "如果面向正北方（北极星方向）开启星轨效果，星星会围绕北极星画出一圈圈绝美同心圆！"
+      ],
+      "positionType": "tripod_fixed",
+      "positionDesc": "三脚架低重心稳固固定，仰角约 30°~45° 将地景剪影压在底边 1/5",
+      "movementSteps": [
+        "用手机星空 App（如 Star Walk）提前看一眼银河或北极星方位",
+        "架好三脚架微仰 35°，把山峰或发光帐篷压在画面最下沿，关闭所有手电筒",
+        "按开始录制后彻底远离防踢脚架，安心盖好被子赏星空 1~1.5 小时收获大片！"
+      ],
+      "gear": [
+        "稳固三脚架（绝对必备）",
+        "大容量充电宝+长线",
+        "镜头暖贴/防露水带（夜间露水重时超管用）"
+      ],
+      "postTip": "录完后不仅有震撼的 4K 星空延时视频，还可以从视频里导出绝美高清单张星轨照片当手机壁纸！"
+    },
+    "image": {
+      "localPath": "assets/images/scenes/starry-sky-starlapse.jpg",
+      "alt": "高山帐篷前景与璀璨银河星轨参考构图",
+      "searchQuery": "milky way starry night sky mountain silhouette star trails",
+      "fallbackQuery": "night sky stars milky way mountains"
+    }
+  }
+]

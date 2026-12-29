@@ -1,0 +1,10 @@
+{
+  "appId": "com.aceguide.acepro",
+  "appName": "AceGuide 旅拍助手",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0B0D10",
+    "allowMixedContent": false
+  }
+}

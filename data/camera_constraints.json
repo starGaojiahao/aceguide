@@ -1,0 +1,129 @@
+{
+  "cameraModel": "Insta360 Ace Pro",
+  "generation": 1,
+  "hardware": {
+    "sensor": "1/1.3 英寸 CMOS",
+    "lens": "徕卡 SUMMARIT 镜头（等效 16mm，F2.6）",
+    "chip": "5nm AI 芯片",
+    "screen": "2.4 英寸翻转触摸屏",
+    "waterproofBareMeters": 10,
+    "waterproofCaseMeters": 60,
+    "batteryMah": 1650,
+    "maxBitrateMbps": 170,
+    "clarityZoom": "2x 清晰变焦（双击屏幕）"
+  },
+  "validMediaTypes": ["video", "photo", "timelapse", "slowmo"],
+  "validCategories": [
+    "自然山海",
+    "季节天气",
+    "城市人文",
+    "人像Vlog",
+    "玩水冰雪",
+    "户外运动",
+    "美食萌宠",
+    "交通旅途",
+    "演出延时"
+  ],
+  "validLightings": [
+    "晴天强光",
+    "柔和阴天",
+    "日出日落",
+    "室内暗光",
+    "夜晚灯光",
+    "漆黑星空"
+  ],
+  "validModes": {
+    "video": [
+      "普通录像",
+      "自由比例录像 (FreeFrame)",
+      "纯净夜景 (PureVideo)"
+    ],
+    "photo": [
+      "普通拍照",
+      "HDR 拍照",
+      "间隔拍照",
+      "连拍"
+    ],
+    "timelapse": [
+      "延时摄影 (Timelapse)",
+      "移动延时 (TimeShift)",
+      "星空延时 (Starlapse)"
+    ],
+    "slowmo": [
+      "慢动作"
+    ]
+  },
+  "validResolutions": {
+    "video": ["8K", "4K", "2.7K", "1080p"],
+    "photo": ["48MP", "36MP", "12MP", "9MP"],
+    "timelapse": ["8K", "4K", "2.7K", "1080p"],
+    "slowmo": ["4K", "2.7K", "1080p"]
+  },
+  "validFpsByMode": {
+    "普通录像": [24, 25, 30, 48, 50, 60, 100, 120],
+    "自由比例录像 (FreeFrame)": [24, 25, 30, 48, 50, 60],
+    "纯净夜景 (PureVideo)": [24, 25, 30],
+    "慢动作": [100, 120, 200, 240],
+    "延时摄影 (Timelapse)": [30],
+    "移动延时 (TimeShift)": [30],
+    "星空延时 (Starlapse)": [30]
+  },
+  "validAspectRatios": ["16:9", "4:3", "2.35:1", "9:16（竖拍安装）"],
+  "validFovs": [
+    "运动广角 (ActionView)",
+    "广角 (Wide)",
+    "自然广角",
+    "去畸变 (Dewarp)",
+    "45°水平矫正",
+    "360°水平矫正（后期FreeFrame）",
+    "默认（后期自由调整）"
+  ],
+  "validStabilizations": [
+    "关闭",
+    "低",
+    "标准",
+    "高",
+    "后期自由调整 (FreeFrame)",
+    "不适用（拍照/固定三脚架）"
+  ],
+  "validSharpness": ["低", "中", "高"],
+  "validColorProfiles": ["标准", "鲜艳", "平直 / I-Log"],
+  "validAudioModes": ["立体声", "降风噪", "指向性收音", "无声/不适用"],
+  "validExposurePresets": ["无（默认）", "防闪烁", "抖动模糊改善", "不适用"],
+  "validGestures": [
+    "mode",
+    "swipe_up",
+    "swipe_left",
+    "swipe_down",
+    "corner_fov",
+    "double_tap",
+    "hardware"
+  ],
+  "validOverlays": [
+    "thirds",
+    "center",
+    "leading",
+    "diagonal",
+    "frame",
+    "vertical_safe"
+  ],
+  "validPositions": [
+    "eye_level",
+    "low_angle",
+    "high_angle",
+    "selfie_arm",
+    "chest_pov",
+    "tripod_fixed",
+    "glass_press",
+    "top_down"
+  ],
+  "rules": {
+    "activeHdrMaxFpsAcePro1": 30,
+    "activeHdrDisallowedResolutions": ["8K"],
+    "pureVideoMaxFpsAcePro1": 30,
+    "freeFrameRequiredAspectRatio": "4:3",
+    "freeFrameMaxFps": 60,
+    "eightKMaxFpsAcePro1": 24,
+    "slowMoMinFps": 100
+  }
+}

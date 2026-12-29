@@ -1,0 +1,47 @@
+{
+  "name": "AceGuide · 影石 Ace Pro 旅拍助手",
+  "short_name": "AceGuide",
+  "description": "专为 Insta360 Ace Pro（一代）小白打造的离线旅游拍摄参数配置与取景指导 App，内置 50 个全场景方案。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "lang": "zh-CN",
+  "categories": ["photography", "travel", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "3步拍照问诊",
+      "short_name": "拍照问诊",
+      "description": "3步快速找到最合适的 Ace Pro 参数",
+      "url": "./index.html#wizard"
+    },
+    {
+      "name": "我的预设本",
+      "short_name": "我的预设",
+      "description": "查看已收藏的旅拍场景与机身预设",
+      "url": "./index.html#presets"
+    }
+  ]
+}
