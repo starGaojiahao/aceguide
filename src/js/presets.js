@@ -65,7 +65,7 @@ export function createPresetsController({ container, getScenes, onOpenScene, onF
                   return `
                     <article class="scene-card" data-open-fav="${sc.id}" role="button">
                       <div class="scene-card-body" style="flex-direction:row;align-items:center;gap:12px;">
-                        <img src="./${sc.image.localPath}" alt="${sc.title}" style="width:92px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;" />
+                        <img src="${sc.image.runtimeSrc || './' + sc.image.localPath}" alt="${sc.title}" style="width:92px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;" />
                         <div style="flex:1;min-width:0;">
                           <div style="font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${sc.title}</div>
                           <div style="font-size:11.5px;color:var(--accent);margin-top:2px;">${qp.mode} · ${spec}</div>

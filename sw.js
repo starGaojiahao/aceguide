@@ -3,7 +3,7 @@
  * 由 scripts/generate_sw.py 自动生成。
  */
 
-const CACHE_NAME = 'aceguide-v1.2-offline-50scenes';
+const CACHE_NAME = 'aceguide-v1.3-offline-ota';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -18,6 +18,7 @@ const PRECACHE_ASSETS = [
   "./src/js/app.js",
   "./src/js/storage.js",
   "./src/js/cameraBridge.js",
+  "./src/js/updater.js",
   "./src/js/search.js",
   "./src/js/wizard.js",
   "./src/js/sceneDetail.js",
@@ -25,6 +26,7 @@ const PRECACHE_ASSETS = [
   "./src/js/presets.js",
   "./src/js/glossary.js",
   "./data/camera_constraints.json",
+  "./data/version.json",
   "./data/scenes.json",
   "./data/glossary.json",
   "./assets/images/credits.json",

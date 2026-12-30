@@ -5,6 +5,9 @@ on:
     branches: ["main", "master"]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-android-apk:
     runs-on: ubuntu-latest
@@ -40,10 +43,25 @@ jobs:
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk ../AceGuide-latest.apk
 
       - name: Upload AceGuide-Android.apk Artifact
         uses: actions/upload-artifact@v4
         with:
           name: AceGuide-Android-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: AceGuide-latest.apk
           retention-days: 30
+
+      - name: Publish Direct-Download APK to GitHub Release (latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          APP_VER=$(python3 -c "import json; print(json.load(open('data/version.json'))['appVersion'])")
+          DATA_VER=$(python3 -c "import json; print(json.load(open('data/version.json'))['dataVersion'])")
+          NOTES="AceGuide v${APP_VER} (场景库 ${DATA_VER}) — 专为一代 Insta360 Ace Pro 打造，支持应用内一键热更新场景库与图片。"
+          if gh release view latest >/dev/null 2>&1; then
+            gh release edit latest --title "AceGuide v${APP_VER} (最新安卓安装包)" --notes "$NOTES"
+            gh release upload latest AceGuide-latest.apk --clobber
+          else
+            gh release create latest AceGuide-latest.apk --title "AceGuide v${APP_VER} (最新安卓安装包)" --notes "$NOTES" --latest
+          fi

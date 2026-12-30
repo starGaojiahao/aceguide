@@ -254,7 +254,7 @@ export function createWizardController({ container, getScenes, onOpenScene }) {
             return `
               <article class="scene-card" data-open-id="${sc.id}" role="button">
                 <div class="scene-cover-wrap">
-                  <img class="scene-cover" src="./${sc.image.localPath}" alt="${sc.image.alt}" />
+                  <img class="scene-cover" src="${sc.image.runtimeSrc || './' + sc.image.localPath}" alt="${sc.image.alt}" />
                   <div class="scene-cover-gradient"></div>
                   <div class="scene-badges-top">
                     <span class="pill-tag pill-video">${idx === 0 ? '🏆 最推荐首选' : `备选方案 #${idx + 1}`}</span>

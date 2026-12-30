@@ -84,7 +84,7 @@ export function createSceneDetailController({ drawerEl, innerEl, getCredits, onF
             <span class="spec-chip">${sc.lighting}</span>
           </div>
           <div class="viewfinder-box" id="viewfinderBox">
-            <img class="viewfinder-img" src="./${sc.image.localPath}" alt="${sc.image.alt}" />
+            <img class="viewfinder-img" src="${sc.image.runtimeSrc || './' + sc.image.localPath}" alt="${sc.image.alt}" />
             <div id="overlayHost">${renderOverlaySVG(activeOverlay)}</div>
           </div>
           <div class="overlay-controls no-scrollbar" id="overlayControls">

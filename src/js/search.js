@@ -188,7 +188,7 @@ export function createExploreController({ container, getScenes, onOpenScene, onO
         return `
           <article class="scene-card" data-id="${sc.id}" role="button" tabindex="0">
             <div class="scene-cover-wrap">
-              <img class="scene-cover" src="./${sc.image.localPath}" alt="${sc.image.alt}" loading="lazy" />
+              <img class="scene-cover" src="${sc.image.runtimeSrc || './' + sc.image.localPath}" alt="${sc.image.alt}" loading="lazy" />
               <div class="scene-cover-gradient"></div>
               <div class="scene-badges-top">
                 <div style="display:flex;gap:6px;align-items:center;">

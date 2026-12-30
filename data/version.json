@@ -1,0 +1,23 @@
+{
+  "appVersion": "1.2.0",
+  "dataVersion": "v50-6482216d",
+  "sceneCount": 50,
+  "updatedAt": "2026-12-30T02:48:02Z",
+  "releaseNotes": [
+    "新增应用内实时检查更新与场景库免重装热更新（支持国内直连镜像自动切换）",
+    "内置 50 个一代 Insta360 Ace Pro 全覆盖旅游场景与离线高清实拍图",
+    "新增 GitHub Releases 直链新版 APK 一键检测与下载入口"
+  ],
+  "hashes": {
+    "scenes": "211648cbe446",
+    "glossary": "02af05fee5f8",
+    "credits": "f1e240bfddb6"
+  },
+  "apkDownloadUrl": "https://github.com/starGaojiahao/aceguide/releases/latest/download/AceGuide-latest.apk",
+  "releasePageUrl": "https://github.com/starGaojiahao/aceguide/releases/latest",
+  "mirrors": [
+    "https://cdn.jsdelivr.net/gh/starGaojiahao/aceguide@main/",
+    "https://stargaojiahao.github.io/aceguide/",
+    "https://raw.githubusercontent.com/starGaojiahao/aceguide/main/"
+  ]
+}

@@ -57,12 +57,15 @@
 4. 用**安卓手机 Chrome / Edge 浏览器**打开该网址，点击页面顶部的黄色 **「安装 App」** 按钮（或浏览器菜单 →「添加到主屏幕 / 安装应用」）。
 5. 安装完成后桌面会出现 **AceGuide 图标**，打开一次等待 3 秒后台自动缓存完 50 张图片，以后**彻底关网/开飞行模式也能 100% 使用**！
 
-### 方式三：获取原生 Android `.apk` 安装包（无需在本地装 Android Studio！）
-本项目已内置 Capacitor 配置（`capacitor.config.json`、`package.json`）与云端打包流水线（`.github/workflows/build-apk.yml`）：
-1. 按方式二将代码推送到 GitHub 后，点击仓库顶部的 **`Actions`** 选项卡。
-2. 选择工作流 **`Build Android APK (AceGuide)`**（每次推送自动触发，也可点 `Run workflow` 手动运行）。
-3. 等待约 3~5 分钟构建完成后，在页面底部的 **`Artifacts`** 区域下载 **`AceGuide-Android-APK`**，解压得到 `app-debug.apk`。
-4. 传到安卓手机直接点击安装即可（完全离线原生 App 壳，内置全部 50 个场景与高清图）！
+### 方式三：获取原生 Android `.apk` 安装包（无需在本地装 Android Studio，支持应用内免重装热更新！）
+本项目已内置 Capacitor 配置（`capacitor.config.json`、`package.json`）与云端打包发布流水线（`.github/workflows/build-apk.yml`）：
+1. 每次推送到 `main` 分支后，GitHub Actions 会自动编译并将直链安装包发布到仓库 **Releases (`latest`)**，免登录直链地址：
+   `https://github.com/starGaojiahao/aceguide/releases/latest/download/AceGuide-latest.apk`
+2. 也可在仓库 `Actions → Build Android APK (AceGuide)` 页面底部的 **Artifacts** 下载 `AceGuide-Android-APK`。
+3. **内置实时下载更新（OTA）**：
+   - 安装 v1.2.0 及以上 APK 后，点顶部 **「🔄 更新」** 按钮即可检查最新云端版本；
+   - 新增旅游场景、调整 Ace Pro 参数或新增实拍图时，点 **「立即热更新场景库（免重装 APK）」** 即可通过多源加速节点（优先国内直连友好的 jsDelivr，自动回退 GitHub Pages/Raw）直接写入手机本地离线数据库，**无需重装 APK**；
+   - 仅在 App 界面/底层代码有大升级时，点击弹窗内的直链下载新版 APK 覆盖安装即可。
 
 ---
 
